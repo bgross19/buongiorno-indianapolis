@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <title>Buongiorno, Indianapolis!</title>
     <link>https://bgross19.github.io/buongiorno-indianapolis/</link>
@@ -27,9 +27,15 @@
       <title>Buongiorno, Indianapolis! — Anteprima della Settimana (Domenica 6 dicembre 2026)</title>
       <description>Domenica piovosa e ventosa a Indianapolis con la Messa e la somministrazione di Simparico Trio, più la panoramica completa della settimana dal sette al tredici dicembre.</description>
       <itunes:summary>Domenica piovosa e ventosa a Indianapolis con la Messa e la somministrazione di Simparico Trio, più la panoramica completa della settimana dal sette al tredici dicembre.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Domenica piovosa e ventosa a Indianapolis con la Messa e la somministrazione di Simparico Trio, più la panoramica completa della settimana dal sette al tredici dicembre.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto all'episodio speciale della domenica di Buongiorno, Indianapolis, la nostra Anteprima della Settimana! Oggi è domenica sei dicembre duemilaventisei. Partiamo subito dalle previsioni del tempo per questa domenica a Indianapolis. Ci attende una giornata molto piovosa e ventosa, anche se con temperature miti: la probabilità di precipitazioni diurna è al novantotto percento. Dopo qualche rovescio leggero nelle prime ore del mattino, la pioggia si farà da moderata a forte proprio tra le otto e le dieci, in coincidenza con l'uscita per la Messa, per poi concedere una tregua nuvolosa intorno a mezzogiorno e riprendere con nuovi rovesci tra la serata e la notte. La minima di partenza è intorno ai cinquantadue gradi Fahrenheit, circa undici gradi Celsius, con una massima pomeridiana fino a sessantaquattro gradi Fahrenheit, ovvero diciotto gradi Celsius, prima di scendere verso i quarantotto gradi in tarda serata. Attenzione anche al vento, che soffierà sostenuto da sud-sudest fino a diciannove o ventuno miglia orarie in tarda mattinata. Per quanto riguarda gli impegni di oggi, alle dieci fino alle undici c'è la Messa alla chiesa di Christ the King sul calendario Family, e tra le attività ti ricordo la scadenza mensile per dare Simparico Trio. Passiamo ora alla panoramica della settimana entrante, da lunedì sette a domenica tredici dicembre. La settimana si apre lunedì sette con un Red Day a Cathedral, dedicato al Period Ten dalle otto e trenta alle quindici e quindici senza lezioni di latino, e con l'allenamento di squadra del lunedì pomeriggio, dalle quindici e trenta alle diciassette, per il Long Run da trenta a cinquanta minuti più allunghi. Martedì otto sarà invece la giornata più densa: è un Blue Day con moduli da sessantacinque minuti e la tua lezione di Latino primo al secondo periodo, dalle undici e cinque alle dodici e cinquantacinque. Dopo il check in mattutino, alle quindici e quindici hai la riunione del team EdTech per il secondo trimestre, per la quale risultano due inviti paralleli su Google Meet fino alle sedici o sedici e quindici, e poi alle sedici e quarantacinque sei atteso alla Butler University per il ripasso del capitolo quindici di Latino centouno. Mercoledì nove è un'altra giornata intensa e con qualche incastro da verificare in anticipo: a Cathedral è Gold Day con le due classi di Latino quarto e quinto AP al sesto e settimo periodo. Sul calendario Family dalle otto e quarantacinque alle dieci e quarantacinque c'è la visita ostetrica con Naomi, in contemporanea con il check in e il team meeting del mattino, mentre sul calendario personale dalle undici alle undici e quarantacinque compare un pranzo con Javy che si sovrappone all'inizio della tua lezione delle undici e cinque. Nel pomeriggio, dalle quindici e trenta alle diciassette, la squadra svolge le ripetute sui mille metri in soglia. Giovedì dieci torna il Blue Day da ottantacinque minuti con Latino primo dalle dieci e cinque alle undici e trenta, seguito alle sedici e quarantacinque dalla lezione di ripasso generale di Saturnalia alla Butler University. Venerdì undici è Gold Day da ottantacinque minuti con le lezioni di Latino quarto e quinto AP e, durante la pausa pranzo tra le undici e trentacinque e le tredici e cinque, il pranzo natalizio di ringraziamento organizzato dal Mothers Club nel Theatre Atrium. Sabato dodici è completamente libero su tutti i calendari, mentre domenica tredici si chiude con la Messa delle dieci. Per proteggere il tuo tempo secondo la filosofia Do Less, Be More, il consiglio della settimana è risolvere già tra oggi e lunedì le sovrapposizioni di martedì pomeriggio e mercoledì, e difendere il Red Day di lunedì e l'intero sabato dodici come spazi di respiro per te e per la famiglia. Chiudiamo con la frase del giorno, di William James: L'arte di essere saggi è l'arte di sapere cosa trascurare. Buona domenica, Brian, e buona settimana!</p>
+]]></content:encoded>
       <pubDate>Sun, 06 Dec 2026 04:18:31 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-12-06</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-06.mp3" length="1440000" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-06.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>240</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -39,9 +45,15 @@
       <title>Buongiorno, Indianapolis! — Sabato 5 dicembre 2026</title>
       <description>Sabato nuvoloso e mite a Indianapolis con agenda completamente libera su tutti i calendari per riposo, famiglia, corsa o homebrewing.</description>
       <itunes:summary>Sabato nuvoloso e mite a Indianapolis con agenda completamente libera su tutti i calendari per riposo, famiglia, corsa o homebrewing.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Sabato nuvoloso e mite a Indianapolis con agenda completamente libera su tutti i calendari per riposo, famiglia, corsa o homebrewing.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata del sabato di Buongiorno, Indianapolis! Oggi è sabato cinque dicembre duemilaventisei. Partiamo dalle previsioni del tempo per la nostra città. Ci attende un sabato prevalentemente nuvoloso ma decisamente mite e quasi del tutto asciutto, prima delle piogge più intense previste per domani, domenica. La probabilità di precipitazioni resta bassa, attorno al venti percento, con una sola piccola possibilità di pioviggine intorno a mezzogiorno. Le temperature partono già intorno ai cinquantuno o cinquantadue gradi Fahrenheit, circa undici gradi Celsius, per salire nel pomeriggio fino a una massima di sessanta gradi Fahrenheit, ovvero sedici gradi Celsius, mantenendosi poi miti sui cinquantaquattro gradi, circa dodici gradi Celsius, in serata. Il vento soffierà molto leggero da sudovest intorno alle cinque miglia orarie, ruotando poi dolcemente da sudest in serata. Passiamo ora alla tua agenda di oggi, che porta una notizia splendida: su tutti i tuoi calendari attivi, da Cathedral a Personal, da Family ad Alicia Work Schedule fino al calendario della squadra, non c'è nemmeno un impegno programmato per oggi. Tra le attività rimane aperta soltanto la lettera per il Cathedral Senior Retreat, con scadenza il due gennaio. È quindi una vera pagina bianca, ideale per vivere al meglio lo spunto Do Less, Be More di questo sabato. Approfitta del clima mite prima della pioggia di domani per una corsa senza orologio, dedica del tempo lento alla famiglia o a un progetto personale che ti appassiona, come la scrittura o l'homebrewing, senza trasformare la giornata libera in una lista di commissioni da spuntare. Chiudiamo con la frase del giorno, di Lin Yutang: Oltre alla nobile arte di fare le cose, c'è la nobile arte di lasciare le cose incompiute: la saggezza della vita consiste nell'eliminare ciò che non è essenziale. Buon sabato e buon riposo, Brian, e a domani per l'anteprima della settimana!</p>
+]]></content:encoded>
       <pubDate>Sat, 05 Dec 2026 04:08:27 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-12-05</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-05.mp3" length="728784" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-05.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>121</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -51,9 +63,15 @@
       <title>Buongiorno, Indianapolis! — Venerdì 4 dicembre 2026</title>
       <description>Mattinata piovosa ma molto mite a Indianapolis, orario Gold Day a Cathedral con la colazione dei Merit Scholar, le classi di Latino quarto e AP e una sovrapposizione da verificare nel primo pomeriggio.</description>
       <itunes:summary>Mattinata piovosa ma molto mite a Indianapolis, orario Gold Day a Cathedral con la colazione dei Merit Scholar, le classi di Latino quarto e AP e una sovrapposizione da verificare nel primo pomeriggio.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Mattinata piovosa ma molto mite a Indianapolis, orario Gold Day a Cathedral con la colazione dei Merit Scholar, le classi di Latino quarto e AP e una sovrapposizione da verificare nel primo pomeriggio.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata del venerdì di Buongiorno, Indianapolis! Oggi è venerdì quattro dicembre duemilaventisei. Partiamo subito dalle previsioni del tempo per la nostra città, perché stamattina serve l'ombrello. In queste prime ore sta già piovendo e tra le cinque e le sette sono attesi rovesci da moderati a forti, con una probabilità di precipitazioni al novantanove percento nella prima parte della giornata. La pioggia si attenuerà in pioviggine intorno alle otto, lasciando spazio a un cielo nuvoloso tra tarda mattinata e primo pomeriggio, poi a un'altra piccola possibilità del venti percento di pioggia debole tra le quindici e le sedici, prima di schiarite in serata. Le temperature restano molto miti per dicembre: si parte già da cinquantuno gradi Fahrenheit, circa undici gradi Celsius, per salire nel pomeriggio fino a una massima di sessantadue gradi Fahrenheit, ovvero diciassette gradi Celsius, e scendere solo fino a cinquantasei gradi in serata. Il vento soffierà da sud intorno alle tredici miglia orarie, ruotando poi da sudovest nel pomeriggio. Passiamo ora alla tua agenda di oggi. A Cathedral è un Gold Day con moduli da sessantacinque minuti, quindi dopo il Period Zero delle sette e cinque si seguono i periodi cinque, dieci, sei, sette e otto. La tua mattinata inizia presto, dalle sette e quindici alle otto e quindici, con il Merit Scholar Breakfast. Subito dopo, dalle otto e trenta alle nove, hai il Loretto Hall Check In. Dopo il Period Ten, dalle undici e cinque alle dodici e cinquantacinque insegni il sesto periodo di Latino quarto e quinto AP nella stanza duemiladuecentoquattro. Nel primo pomeriggio, dalle tredici alle quattordici e cinque, è in orario il settimo periodo della stessa classe in biblioteca, ma attenzione: esattamente nello stesso orario, dalle tredici alle quattordici, sul calendario Cathedral risulta anche l'osservazione didattica con Nicholas Jamell. Ti conviene verificare al volo questa sovrapposizione prima di pranzo per confermare o spostare l'osservazione. L'ottavo periodo, dalle quattordici e dieci alle quindici e quindici, è invece libero da lezioni. Per la squadra di corsa, il venerdì prevede una corsa facile in autonomia, dai ventotto ai quaranta minuti a seconda del gruppo, seguita dalla routine per le anche. Sui calendari Personal, Family, Family CC e Alicia Work Schedule non ci sono altri impegni oggi, mentre tra le attività rimane aperta soltanto la lettera per il Cathedral Senior Retreat, con scadenza a gennaio. Per lo spunto Do Less, Be More di oggi: con l'arrivo del fine settimana e una serata completamente libera da impegni in calendario, risolvi in mattinata la sovrapposizione delle tredici e usa l'ottavo periodo libero per chiudere la settimana lavorativa prima di tornare a casa, così da staccare davvero stasera. Chiudiamo con la frase del giorno, di Marco Aurelio: Non sprecare più tempo a discutere su come dovrebbe essere una persona perbene: siilo. Buona giornata, buon venerdì e buon fine settimana, Brian!</p>
+]]></content:encoded>
       <pubDate>Fri, 04 Dec 2026 04:22:17 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-12-04</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-04.mp3" length="1132560" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-04.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>189</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -63,9 +81,15 @@
       <title>Buongiorno, Indianapolis! — Giovedì 3 dicembre 2026</title>
       <description>Giornata nuvolosa ma molto mite a Indianapolis, Blue Day con Late Start a Cathedral, sviluppo professionale, osservazione didattica, Latino uno e lezione serale alla Butler University.</description>
       <itunes:summary>Giornata nuvolosa ma molto mite a Indianapolis, Blue Day con Late Start a Cathedral, sviluppo professionale, osservazione didattica, Latino uno e lezione serale alla Butler University.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Giornata nuvolosa ma molto mite a Indianapolis, Blue Day con Late Start a Cathedral, sviluppo professionale, osservazione didattica, Latino uno e lezione serale alla Butler University.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata di oggi di Buongiorno, Indianapolis! È giovedì tre dicembre duemilaventisei. Cominciamo dal bollettino meteo per la nostra città. Ci aspetta una giornata prevalentemente nuvolosa, con soltanto una breve schiarita possibile verso le cinque del pomeriggio, ma ancora asciutta e insolitamente mite per l'inizio di dicembre: la probabilità di pioggia resta bassa, attorno al dieci percento, in attesa del peggioramento di domani. La mattina parte già intorno ai quarantasei gradi Fahrenheit, circa otto gradi Celsius, per salire nel pomeriggio fino a una massima di sessantuno gradi Fahrenheit, ovvero sedici gradi Celsius. Il vento soffierà da sud intorno alle nove miglia orarie, ruotando leggermente da sudest in serata, con una minima notturna attorno ai quarantasei gradi Fahrenheit, circa otto gradi Celsius. Vediamo ora la tua agenda di oggi. La giornata si apre presto sul calendario personale, dalle sei e trenta alle sette e quindici, con la sessione di Weight Training. A Cathedral è in programma un Blue Day con Late Start e moduli da sessantacinque minuti: le lezioni iniziano infatti alle nove e cinquanta. Prima dell'inizio delle classi, dalle otto alle nove e quaranta partecipi al Professional Development a Cathedral High School. A seguire, dalle nove e quarantacinque alle dieci e quindici hai il Loretto Hall Check In, e subito dopo, dalle dieci e quindici alle undici, l'osservazione didattica con Dolores Arteaga. Dalle undici e cinque alle dodici e cinquantacinque insegni il secondo periodo di Latino primo nella stanza duemiladuecentoquattro. Il pomeriggio scolastico prosegue con il terzo e il quarto periodo liberi da lezioni in aula, dalle tredici alle quindici e quindici, prima dell'ultimo impegno della giornata: dalle sedici e quarantacinque alle diciotto sei alla Butler University per la tua lezione di Latino centouno sul capitolo quindici, dedicata alle desinenze personali attive e passive e ai pronomi personali. Per quanto riguarda la squadra, il giovedì prevede una corsa facile in autonomia, da ventitré a trentacinque minuti in base al gruppo, abbinata alla routine di core. Sui calendari Family, Family CC e Alicia Work Schedule non ci sono altri impegni oggi, mentre tra le attività rimane solo la lettera per il Cathedral Senior Retreat con scadenza a gennaio. Per lo spunto Do Less, Be More di oggi: visto che la mattina è scandita in sequenza stretta tra pesi, sviluppo professionale, check in, osservazione e lezione, difendi la finestra libera del primo pomeriggio tra le tredici e le quindici e quindici. Evita di riempirla di riunioni improvvise e usala per ricaricare le energie e preparare con calma il rientro alla Butler. Chiudiamo con la frase del giorno, di Seneca: Non si osa perché è difficile; è difficile perché non si osa. Buona giornata, Brian, e a domani!</p>
+]]></content:encoded>
       <pubDate>Thu, 03 Dec 2026 04:22:43 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-12-03</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-03.mp3" length="1070640" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-03.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>178</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -75,9 +99,15 @@
       <title>Buongiorno, Indianapolis! — Mercoledì 2 dicembre 2026</title>
       <description>Meteo mite e asciutto a Indianapolis, orario Gold Day a Cathedral con le classi di Latino quarto e AP, riunione del team tecnologico e tempo run pomeridiano.</description>
       <itunes:summary>Meteo mite e asciutto a Indianapolis, orario Gold Day a Cathedral con le classi di Latino quarto e AP, riunione del team tecnologico e tempo run pomeridiano.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Meteo mite e asciutto a Indianapolis, orario Gold Day a Cathedral con le classi di Latino quarto e AP, riunione del team tecnologico e tempo run pomeridiano.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto a una nuova puntata di Buongiorno, Indianapolis! Oggi è mercoledì due dicembre duemilaventisei. Partiamo subito dalle previsioni del tempo per la nostra città. Dopo una mattinata fresca con qualche banco di nebbia sparsa prima delle otto e una minima attorno ai trentatré gradi Fahrenheit, circa un grado Celsius, il cielo vedrà un aumento della nuvolosità alternato a schiarite parziali, regalandoci un pomeriggio decisamente mite per il periodo, con una massima vicino ai cinquantasette gradi Fahrenheit, ovvero quattordici gradi Celsius. Non sono previste precipitazioni per tutta la giornata, mentre il vento soffierà leggero da sud-sudovest tra tre e sette miglia orarie. In serata il cielo diventerà prevalentemente nuvoloso, con una minima intorno ai quarantadue gradi Fahrenheit, circa sei gradi Celsius. Passiamo ora alla tua agenda di oggi. A Cathedral è un Gold Day con moduli da ottantacinque minuti, quindi la giornata scolastica inizia con il Period Zero alle sette e cinque, per poi seguire i periodi dal quinto all'ottavo. La tua mattinata si apre dalle otto e trenta alle nove con il Loretto Hall Check In, seguito subito dopo, dalle nove alle dieci, dal Team Meeting con il gruppo tecnologico. Dalle dieci e cinque alle undici e trenta insegni il sesto periodo di Latino quarto e quinto AP nella stanza duemiladuecentoquattro, e poi prosegui senza interruzioni con il settimo periodo della stessa classe, dalle undici e trentacinque alle tredici e quarantacinque, questa volta in biblioteca. L'ottavo periodo pomeridiano, dalle tredici e cinquanta alle quindici e quindici, è libero da lezioni, dandoti un ottimo margine prima dell'allenamento. Alle quindici e trenta fino alle diciassette, infatti, sei a Cathedral High School per il CIXC Practice del mercoledì dedicato al tempo run: dieci minuti di riscaldamento, quindici minuti di tempo run per i gruppi Blue, Red e Gold oppure dieci minuti per Green e Orange, dieci minuti di defaticamento e cinque allunghi da venti secondi a ritmo cinque chilometri. Sui calendari Personal, Family, Family CC e Alicia Work Schedule non risultano altri impegni per oggi, mentre tra le attività resta in sospeso solo la lettera per il Cathedral Senior Retreat, con scadenza a gennaio. Per lo spunto Do Less, Be More di oggi: con l'ottavo periodo libero e una serata priva di impegni in calendario, usa il pomeriggio tra le quattordici e le quindici e trenta per chiudere le incombenze tecnologiche più urgenti, così da arrivare al campo in piena presenza mentale e goderti poi una serata tranquilla a casa senza portare lavoro con te. Chiudiamo con la citazione del giorno, di Seneca: Non è che abbiamo poco tempo, è che ne perdiamo molto. Buona giornata, Brian, e a domani!</p>
+]]></content:encoded>
       <pubDate>Wed, 02 Dec 2026 04:08:55 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-12-02</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-02.mp3" length="1040400" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-02.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>173</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -87,9 +117,23 @@
       <title>Martedì 1° dicembre 2026 — Benvenuto dicembre tra scuola e Butler</title>
       <description>Meteo asciutto a Indianapolis, orario Blue Day a Cathedral con Parent Coffee, riunioni, osservazione in classe, allenamento autonomo e lezione serale a Butler.</description>
       <itunes:summary>Meteo asciutto a Indianapolis, orario Blue Day a Cathedral con Parent Coffee, riunioni, osservazione in classe, allenamento autonomo e lezione serale a Butler.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Meteo asciutto a Indianapolis, orario Blue Day a Cathedral con Parent Coffee, riunioni, osservazione in classe, allenamento autonomo e lezione serale a Butler.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno Brian, e buon martedì! Benvenuto a Buongiorno Indianapolis. Oggi è martedì primo dicembre duemilaventisei: diamo ufficialmente il benvenuto all'ultimo mese dell'anno.</p>
+<p>Partiamo subito dal meteo. Dicembre si apre a Indianapolis con una giornata asciutta e gradevole, senza alcuna probabilità di pioggia. Dopo un risveglio frizzante intorno a meno due o meno un grado Celsius, circa ventotto o trenta gradi Fahrenheit, le nubi del mattino lasceranno spazio a schiarite soleggiate nel pomeriggio, con una massima intorno agli otto o nove gradi Celsius, cioè tra quarantasei e quarantanove gradi Fahrenheit, e una brezza leggera tra otto e tredici chilometri orari. In serata la temperatura scenderà intorno a zero gradi Celsius.</p>
+<p>Passiamo all'agenda di oggi, che a Cathedral si presenta piuttosto scorrevole e ricca di incontri.</p>
+<p>Seguiamo l'orario Blue da ottantacinque minuti. La mattinata parte alle otto e trenta con il check-in a Loretto Hall, seguito subito dalle nove alle dieci dal Parent Coffee in biblioteca. Dalle dieci e zero cinque alle undici e trenta insegnerai Latino uno nell'aula duemiladuecento quattro, e subito dopo, dalle undici e trentacinque alle dodici e zero cinque, avrai un breve incontro con Dolores Arteaga su Google Meet.</p>
+<p>Dopo la pausa pranzo, tra le tredici e quarantacinque e le quindici e quindici è in programma l'osservazione didattica in classe con Jason Chechitelli. Sul fronte della squadra di corsa, l'allenamento di oggi è individuale, On Your Own, con una corsa facile tra ventitré e trentacinque minuti a seconda del gruppo più la routine Alpha Easy.</p>
+<p>Nel tardo pomeriggio ci si sposta a Butler University per la lezione di Latino centouno dalle sedici e quarantacinque alle diciotto, dedicata alla pratica sui participi e sui verbi deponenti del capitolo quattordici. Tutti gli altri calendari familiari e personali sono liberi.</p>
+<p>Un piccolo spunto in linea con la filosofia Do Less, Be More: la giornata è ben concatenata fino alle quindici e quindici, con una finestra tranquilla tra le dodici e zero cinque e le tredici e quarantacinque per pranzare con calma. Tra la fine dell'osservazione e la lezione a Butler hai poi novanta minuti per staccare e arrivare in aula sereno. Una volta concluse le lezioni alle diciotto, proteggi la serata per il riposo in casa con Alicia.</p>
+<p>Chiudiamo con la frase del giorno: Ogni nuovo mese è una pagina bianca: non serve riempirla tutta subito, basta scriverne la prima riga con cura e serenità.</p>
+<p>Buon primo dicembre, buon lavoro a Cathedral, buona lezione a Butler e a risentirci domattina!</p>
+]]></content:encoded>
       <pubDate>Tue, 01 Dec 2026 04:00:00 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-12-01</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-01.mp3" length="952848" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-01.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>159</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -99,9 +143,24 @@
       <title>Lunedì 30 novembre 2026 — Rientro a Cathedral sotto un cielo sereno</title>
       <description>Meteo fresco e soleggiato a Indianapolis, orario Green Day a Cathedral con le classi di latino e allenamento pomeridiano di corsa lunga.</description>
       <itunes:summary>Meteo fresco e soleggiato a Indianapolis, orario Green Day a Cathedral con le classi di latino e allenamento pomeridiano di corsa lunga.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Meteo fresco e soleggiato a Indianapolis, orario Green Day a Cathedral con le classi di latino e allenamento pomeridiano di corsa lunga.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno Brian, e buon lunedì! Benvenuto a Buongiorno Indianapolis. Oggi è lunedì trenta novembre duemilaventisei, ultimo giorno del mese e giornata di ripartenza dopo la pausa del Ringraziamento.</p>
+<p>Partiamo subito dal meteo. Dopo le piogge di ieri, oggi a Indianapolis torna il sereno con un tempo asciutto per tutto il giorno. La mattinata si apre fresca intorno a zero gradi Celsius, circa trentadue gradi Fahrenheit, con qualche nube iniziale destinata presto a lasciare spazio a un cielo prevalentemente soleggiato. Nel pomeriggio la massima toccherà i cinque o otto gradi Celsius, cioè tra i quarantuno e i quarantasei gradi Fahrenheit, con una brezza moderata da ovest intorno ai quindici o venti chilometri orari. In tarda serata le temperature scenderanno verso meno uno o meno due gradi Celsius.</p>
+<p>Passiamo all'agenda di oggi, che si presenta ben scandita e senza riunioni extra.</p>
+<p>A Cathedral oggi seguiamo l'orario Green da quaranta minuti. La mattinata inizia alle otto e trenta con il check-in a Loretto Hall, seguito alle nove e venti da Latino uno nell'aula duemiladuecento quattro. Dalle dieci fino alle tredici e zero cinque avrai oltre tre ore libere da lezioni e riunioni per riprendere il ritmo con calma e pranzare senza fretta.</p>
+<p>Nel pomeriggio riprendono le lezioni con i due blocchi consecutivi di Latino quarto e AP Latin: dalle tredici e zero cinque alle tredici e quarantacinque in aula duemiladuecento quattro, e poi dalle tredici e cinquanta alle quattordici e trenta in biblioteca.</p>
+<p>Alle quindici e trenta scendi in campo a Cathedral per l'allenamento di squadra, fino alle diciassette, dedicato alla corsa lunga a ritmo facile tra i trenta e i cinquanta minuti in base al gruppo, più cinque allunghi da venti secondi.</p>
+<p>Tutti gli altri calendari familiari e personali sono completamente liberi.</p>
+<p>Un piccolo spunto in linea con la filosofia Do Less, Be More: questo lunedì di rientro è strutturato benissimo. Usa le tre ore serene a metà mattinata per organizzare con calma la settimana didattica senza lasciarti sopraffare dalle email arretrate, e una volta finito l'allenamento alle diciassette chiudi la giornata lavorativa per goderti la serata in casa con Alicia.</p>
+<p>Chiudiamo con la frase del giorno: Riprendere il cammino dopo una pausa non chiede fretta, ma la serenità di fare un passo alla volta.</p>
+<p>Buon lunedì, buon rientro a Cathedral, buon allenamento e a risentirci domattina!</p>
+]]></content:encoded>
       <pubDate>Mon, 30 Nov 2026 04:00:00 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-11-30</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-11-30.mp3" length="878400" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-11-30.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>146</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -111,9 +170,26 @@
       <title>Domenica 29 novembre 2026 — Anteprima della Settimana (29 novembre – 6 dicembre)</title>
       <description>Meteo domenicale e tendenza settimanale a Indianapolis, Messa di oggi e panoramica della settimana di rientro tra Cathedral, Butler University e squadra di corsa.</description>
       <itunes:summary>Meteo domenicale e tendenza settimanale a Indianapolis, Messa di oggi e panoramica della settimana di rientro tra Cathedral, Butler University e squadra di corsa.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Meteo domenicale e tendenza settimanale a Indianapolis, Messa di oggi e panoramica della settimana di rientro tra Cathedral, Butler University e squadra di corsa.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno Brian, e buona domenica! Benvenuto a Buongiorno Indianapolis, lo speciale domenicale di anteprima della settimana. Oggi è domenica ventinove novembre duemilaventisei.</p>
+<p>Partiamo subito dal meteo. Oggi a Indianapolis ci attende una domenica decisamente uggiosa: cielo coperto con piogge diffuse dalla tarda mattinata fino alla prima serata, con probabilità vicina al cento per cento, accumuli tra tredici e diciannove millimetri e raffiche di vento pomeridiane tra quaranta e cinquantacinque chilometri orari. La massima resterà intorno ai nove o dieci gradi Celsius, circa quarantotto o cinquanta gradi Fahrenheit, con minime nella notte intorno a meno uno o zero gradi quando le piogge si esauriranno. Per la settimana entrante, da lunedì trenta novembre a domenica sei dicembre, il tempo migliorerà subito: lunedì sarà soleggiato e fresco sui quattro o sei gradi Celsius, per poi risalire gradualmente fino a dodici o quindici gradi tra mercoledì e giovedì, prima del ritorno di qualche pioggia tra giovedì notte e venerdì.</p>
+<p>Per quanto riguarda gli impegni di oggi, domenica ventinove novembre, l'unico appuntamento in agenda è la Messa alle dieci del mattino presso la chiesa di Christ the King, seguita da un pomeriggio completamente libero al riparo dalla pioggia.</p>
+<p>Diamo ora uno sguardo ad alto livello alla settimana di rientro post-vacanze, da lunedì trenta novembre a domenica sei dicembre.</p>
+<p>Lunedì trenta sarà una giornata piena con orario Green da quaranta minuti: al mattino check-in alle otto e trenta e Latino uno alle nove e venti; nel pomeriggio i due blocchi consecutivi di Latino quarto dalle tredici e zero cinque alle quattordici e trenta, e poi alle quindici e trenta torni in campo a Cathedral per l'allenamento di squadra di corsa lunga fino alle diciassette.</p>
+<p>Martedì primo dicembre segue il ciclo Blue da ottantacinque minuti con Latino uno al mattino e la riunione del team Matthew ventidue alle quattordici. L'allenamento della squadra sarà individuale, mentre dalle sedici e quarantacinque alle diciotto avrai la lezione a Butler University sul capitolo quattordici.</p>
+<p>Mercoledì due dicembre sarà Gold Day: dopo il Team Meeting delle nove, insegnerai entrambi i blocchi di Latino quarto tra le dieci e zero cinque e le tredici e quarantacinque, e alle quindici e trenta guiderai la seconda sessione in presenza con la squadra per il lavoro di ritmo Tempo fino alle diciassette.</p>
+<p>Giovedì tre prevede un avvio ritardato Blue da sessantacinque minuti: formazione docenti dalle otto alle nove e quaranta, check-in alle nove e quarantacinque, Latino uno alle undici e zero cinque, e nel tardo pomeriggio Butler University dalle sedici e quarantacinque alle diciotto con l'avvio del capitolo quindici.</p>
+<p>Venerdì quattro inizia presto alle sette e quindici con la colazione dei Merit Scholar, seguita da un Gold Day da sessantacinque minuti con chiusura delle lezioni alle quattordici e zero cinque. Sabato cinque sarà interamente libero, e domenica sei avrai la Messa alle dieci.</p>
+<p>Un piccolo spunto in linea con la filosofia Do Less, Be More: la settimana scorre in modo molto regolare, senza grandi sovrapposizioni, con gli impegni più lunghi concentrati lunedì e mercoledì pomeriggio fino alle diciassette e venerdì mattina presto. Proteggi le serate di lunedì, mercoledì e venerdì per staccare completamente dal lavoro dopo il rientro a casa.</p>
+<p>Chiudiamo con la frase del giorno: Rientrare nella routine dopo una pausa non significa perdere la calma, ma portare la pace dei giorni di festa dentro il ritmo quotidiano.</p>
+<p>Buona domenica, buona Messa e a risentirci domattina!</p>
+]]></content:encoded>
       <pubDate>Sun, 29 Nov 2026 04:00:00 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-11-29</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-11-29.mp3" length="1315008" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-11-29.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>219</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -123,9 +199,21 @@
       <title>Sabato 28 novembre 2026 — Sole, famiglia e weekend di pausa</title>
       <description>Meteo asciutto e in miglioramento a Indianapolis prima delle piogge domenicali, agenda libera da lavoro e Baby Shower Brunch in famiglia.</description>
       <itunes:summary>Meteo asciutto e in miglioramento a Indianapolis prima delle piogge domenicali, agenda libera da lavoro e Baby Shower Brunch in famiglia.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Meteo asciutto e in miglioramento a Indianapolis prima delle piogge domenicali, agenda libera da lavoro e Baby Shower Brunch in famiglia.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno Brian, e buon sabato! Benvenuto a Buongiorno Indianapolis. Oggi è sabato ventotto novembre duemilaventisei.</p>
+<p>Partiamo subito dal meteo. Dopo le piogge degli ultimi giorni, oggi a Indianapolis ci godiamo una piacevole tregua asciutta. La mattinata si apre con qualche nube residua ma lascerà presto spazio a un bel sole misto a schiarite e a temperature decisamente più miti, con massime pomeridiane tra i dieci e i dodici gradi Celsius, circa cinquanta o cinquantaquattro gradi Fahrenheit. La brezza da sud-ovest soffierà moderata intorno ai quindici o venti chilometri orari nel pomeriggio, e la serata resterà asciutta fino a notte inoltrata, con minime sui tre o quattro gradi Celsius prima dell'arrivo di nuove piogge nella giornata di domenica.</p>
+<p>Passiamo all'agenda di questo sabato.</p>
+<p>Tutti i calendari scolastici, lavorativi e della squadra di corsa sono completamente liberi: nessuna lezione, nessuna riunione e nessun allenamento programmato. L'unico appuntamento speciale della giornata è sul calendario familiare: dalle dodici alle quattordici è in programma il Baby Shower Brunch presso The Seelaus Home.</p>
+<p>Un piccolo spunto in linea con la filosofia Do Less, Be More: questo sabato ruota interamente attorno agli affetti e alla celebrazione in famiglia. Approfitta delle ore libere del mattino per muoverti senza fretta, goditi il pranzo festoso insieme ad Alicia e lascia il pomeriggio aperto al riposo prima che domani riprenda l'ultima settimana di scuola di novembre.</p>
+<p>Chiudiamo con la frase del giorno: La festa più bella è quella in cui il tempo rallenta per lasciare spazio all'affetto e alla presenza condivisa.</p>
+<p>Buon sabato, buon brunch in famiglia e a risentirci domattina per l'Anteprima della Settimana!</p>
+]]></content:encoded>
       <pubDate>Sat, 28 Nov 2026 04:00:00 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-11-28</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-11-28.mp3" length="628704" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-11-28.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>105</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -135,9 +223,22 @@
       <title>Venerdì 27 novembre 2026 — Un venerdì di pausa e quiete post-festa</title>
       <description>Meteo fresco e umido al mattino a Indianapolis, calendari scolastici e familiari liberi per la pausa del Ringraziamento e corsa facile in autonomia.</description>
       <itunes:summary>Meteo fresco e umido al mattino a Indianapolis, calendari scolastici e familiari liberi per la pausa del Ringraziamento e corsa facile in autonomia.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Meteo fresco e umido al mattino a Indianapolis, calendari scolastici e familiari liberi per la pausa del Ringraziamento e corsa facile in autonomia.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno Brian, e buon venerdì! Benvenuto a Buongiorno Indianapolis. Oggi è venerdì ventisette novembre duemilaventisei, il giorno successivo al Ringraziamento.</p>
+<p>Partiamo subito dal meteo. Questa mattina a Indianapolis ritroviamo gli ultimi strascichi della perturbazione di ieri: cielo coperto con rovesci di pioggia sparsi, e qualche possibile fiocco di neve bagnata nelle prime ore, con una probabilità di precipitazioni intorno al sessanta o settanta per cento soprattutto prima dell'una del pomeriggio. Nel tardo pomeriggio il tempo tenderà a migliorare e a schiarirsi nella notte. Le temperature resteranno fresche, con una massima intorno ai cinque o sette gradi Celsius, circa quarantuno o quarantaquattro gradi Fahrenheit, e una minima notturna vicina a meno uno o zero gradi Celsius. Il vento moderato da ovest nord-ovest tra i sedici e i venticinque chilometri orari farà percepire un freddo pungente: copriti bene se esci.</p>
+<p>Passiamo all'agenda di oggi, che ti regala una giornata di totale respiro.</p>
+<p>Prosegue la pausa festiva: nessun orario scolastico su Cathedral, nessuna riunione lavorativa e nessun impegno su Personal, Family o sul calendario di Alicia. È un venerdì interamente libero da orologi e scadenze.</p>
+<p>Sul calendario della squadra di corsa figura soltanto la seduta individuale On Your Own, con una corsa facile tra i ventotto e i quaranta minuti in base al gruppo, accompagnata dalla routine per le anche. Se decidi di correre anche tu, il momento migliore sarà verso il tardo pomeriggio, quando i rovesci mattutini lasceranno spazio a un po' di tregua.</p>
+<p>Un piccolo spunto in linea con la filosofia Do Less, Be More: questo venerdì senza vincoli è il cuore della tua pausa autunnale. Goditi la casa tranquilla, gli avanzi della festa di ieri, magari un po' di scrittura creativa o la pianificazione serena di qualche progetto personale come la birra artigianale, senza l'urgenza di aprire la casella di lavoro.</p>
+<p>Chiudiamo con la frase del giorno: La vera ricchezza di una pausa è poter scegliere il proprio ritmo senza dover rincorrere l'orologio.</p>
+<p>Buon venerdì, buon riposo e a risentirci domattina per il fine settimana!</p>
+]]></content:encoded>
       <pubDate>Fri, 27 Nov 2026 04:00:00 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-11-27</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-11-27.mp3" length="785808" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-11-27.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>131</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -147,9 +248,22 @@
       <title>Giovedì 26 novembre 2026 — Buon Giorno del Ringraziamento!</title>
       <description>Meteo del Ringraziamento a Indianapolis con pioggia fredda, calendario completamente libero per la famiglia e tradizione del Turkey Trot.</description>
       <itunes:summary>Meteo del Ringraziamento a Indianapolis con pioggia fredda, calendario completamente libero per la famiglia e tradizione del Turkey Trot.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Meteo del Ringraziamento a Indianapolis con pioggia fredda, calendario completamente libero per la famiglia e tradizione del Turkey Trot.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno Brian, e buon Giorno del Ringraziamento! Benvenuto a Buongiorno Indianapolis. Oggi è giovedì ventisei novembre duemilaventisei.</p>
+<p>Partiamo subito dal meteo, che oggi fa davvero venire voglia di stare al caldo in casa. A Indianapolis è attesa una giornata di pioggia fredda e persistente, con probabilità di precipitazioni al cento per cento, particolarmente intensa tra le otto e le dieci del mattino e per tutto il pomeriggio, con accumuli complessivi tra i venticinque e i trentotto millimetri. Le temperature massime resteranno basse intorno ai sei o sette gradi Celsius, circa quarantatré o quarantaquattro gradi Fahrenheit, ma una brezza vivace da nord-est con raffiche fino a cinquanta o sessanta chilometri orari farà percepire un freddo vicino allo zero. In serata e durante la notte, con il calo termico verso uno o due gradi Celsius, qualche fiocco di neve bagnata potrà mescolarsi alla pioggia, senza però creare accumuli significativi.</p>
+<p>Passiamo all'agenda di oggi, che rispecchia perfettamente lo spirito della festa.</p>
+<p>Tutti i calendari scolastici, universitari e lavorativi sono completamente liberi: nessuna lezione a Cathedral, nessun impegno a Butler University e nessuna riunione in programma.</p>
+<p>Sul calendario della squadra di corsa compare soltanto la consueta tradizione del giorno del Ringraziamento in autonomia, On Your Own: l'invito a partecipare a una Turkey Trot per i gruppi principali, oppure ventinove minuti di corsa facile per il gruppo junior varsity, più la routine di potenziamento del core. Se qualcuno dei tuoi atleti — o tu stesso — affronterà la gara stamattina, servirà sicuramente una buona giacca antipioggia!</p>
+<p>Un piccolo spunto in linea con la filosofia Do Less, Be More: oggi lascia che la pioggia che batte fuori dai vetri diventi la colonna sonora perfetta di una giornata lenta. Non c'è nulla da organizzare o rincorrere: goditi la cucina, le chiacchiere, la tavola imbandita con Alicia e i tuoi cari, e la semplice bellezza di stare insieme senza orari.</p>
+<p>Chiudiamo con la frase del giorno: La gratitudine è la memoria del cuore: trasforma una tavola condivisa in una festa che dura molto più di un giorno.</p>
+<p>Buon Thanksgiving, buon riposo in famiglia e a risentirci domattina!</p>
+]]></content:encoded>
       <pubDate>Thu, 26 Nov 2026 04:00:00 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-11-26</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-11-26.mp3" length="818928" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-11-26.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>136</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -159,9 +273,22 @@
       <title>Mercoledì 25 novembre 2026 — La vigilia del Ringraziamento</title>
       <description>Meteo a Indianapolis prima delle piogge del Ringraziamento, inizio della pausa scolastica a Cathedral, eventuale Team Meeting e allenamento autonomo.</description>
       <itunes:summary>Meteo a Indianapolis prima delle piogge del Ringraziamento, inizio della pausa scolastica a Cathedral, eventuale Team Meeting e allenamento autonomo.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Meteo a Indianapolis prima delle piogge del Ringraziamento, inizio della pausa scolastica a Cathedral, eventuale Team Meeting e allenamento autonomo.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno Brian, e buon mercoledì! Benvenuto a Buongiorno Indianapolis. Oggi è mercoledì venticinque novembre duemilaventisei, ed è ufficialmente la vigilia del Ringraziamento.</p>
+<p>Partiamo subito dal meteo. Oggi a Indianapolis il cielo sarà prevalentemente nuvoloso per tutta la giornata, con temperature fresche intorno ai sette o otto gradi Celsius di massima, circa quarantacinque gradi Fahrenheit, e una brezza leggera da est nord-est intorno ai quattordici chilometri orari. La buona notizia per chi viaggia oggi è che gran parte delle ore diurne rimarrà asciutta, con solo qualche possibile goccia isolata nel tardo pomeriggio dopo le sedici. La vera perturbazione arriverà infatti nella notte, dopo la mezzanotte, portando piogge diffuse e persistenti per tutta la giornata di giovedì del Ringraziamento, con minime notturne intorno ai quattro gradi Celsius.</p>
+<p>Passiamo all'agenda di oggi, che segna l'inizio della pausa festiva.</p>
+<p>A Cathedral le lezioni sono sospese per le vacanze del Ringraziamento, quindi non c'è alcun orario scolastico né classi di latino. Sul calendario lavorativo compare soltanto il consueto Team Meeting ricorrente alle nove del mattino: vale la pena verificare rapidamente se sia stato annullato per la pausa festiva. Nessuna lezione nemmeno a Butler University.</p>
+<p>Per quanto riguarda la squadra di corsa, l'allenamento di oggi è in autonomia, On Your Own, con una seduta mista che prevede riscaldamento, quindici minuti di ritmo Tempo, defaticamento e quattro allunghi da venti secondi per i gruppi principali, insieme alle routine Alpha Hard e Strides. Tutti i calendari familiari e personali sono completamente liberi.</p>
+<p>Un piccolo spunto in linea con la filosofia Do Less, Be More: questo mercoledì quasi privo di impegni è la soglia perfetta per entrare nello spirito della festa. Risolvi subito l'eventuale controllo per la riunione delle nove e poi chiudi con decisione il computer e gli strumenti di lavoro, proteggendo la giornata per gli ultimi preparativi in cucina, un po' di scrittura e la tranquillità in casa con Alicia.</p>
+<p>Chiudiamo con la frase del giorno: La vigilia di una festa ci ricorda che preparare la casa e il cuore con calma è già metà della gioia che condivideremo domani.</p>
+<p>Buon mercoledì, buona vigilia del Ringraziamento e a risentirci domattina!</p>
+]]></content:encoded>
       <pubDate>Wed, 25 Nov 2026 04:00:00 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-11-25</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-11-25.mp3" length="839952" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-11-25.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>140</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -171,9 +298,22 @@
       <title>Martedì 24 novembre 2026 — Un Red Day sereno prima della pausa</title>
       <description>Meteo a Indianapolis, orario speciale Red Day a Cathedral senza classi regolari di latino, allenamento autonomo della squadra e preparazione alla pausa del Ringraziamento.</description>
       <itunes:summary>Meteo a Indianapolis, orario speciale Red Day a Cathedral senza classi regolari di latino, allenamento autonomo della squadra e preparazione alla pausa del Ringraziamento.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Meteo a Indianapolis, orario speciale Red Day a Cathedral senza classi regolari di latino, allenamento autonomo della squadra e preparazione alla pausa del Ringraziamento.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno Brian, e buon martedì! Benvenuto a Buongiorno Indianapolis. Oggi è martedì ventiquattro novembre duemilaventisei, l'ultima giornata scolastica prima della pausa del Ringraziamento.</p>
+<p>Partiamo subito dal meteo. Oggi a Indianapolis il tempo sarà asciutto e fresco, ideale per gli spostamenti prima della perturbazione attesa tra mercoledì e giovedì. La mattinata si apre con un risveglio rigido intorno a meno due o meno un grado Celsius, circa ventisette o trenta gradi Fahrenheit, e qualche schiarita soleggiata. Nel corso del pomeriggio le nubi aumenteranno gradualmente, con una massima intorno ai sei o sette gradi Celsius, cioè circa quarantaquattro gradi Fahrenheit, accompagnata da una brezza moderata da ovest nord-ovest intorno ai quindici chilometri orari e probabilità di pioggia pari a zero.</p>
+<p>Passiamo all'agenda di oggi, che segna un netto cambio di ritmo rispetto al lunedì.</p>
+<p>A Cathedral oggi è in programma un Red Day speciale con periodo dieci dalle otto e trenta alle quindici e quindici. Non ci sono le tue regolari lezioni di latino, né riunioni o osservazioni a calendario, e questa sera non è prevista alcuna lezione universitaria a Butler.</p>
+<p>Per quanto riguarda la squadra di corsa, l'allenamento di oggi è individuale, On Your Own, con una corsa facile tra i ventisei e i trentacinque minuti a seconda del gruppo, accompagnata dalla routine Alpha Easy. Tutti gli altri calendari personali e familiari sono completamente liberi.</p>
+<p>Un piccolo spunto in linea con la filosofia Do Less, Be More: dopo la giornata intensa di ieri, questo Red Day ti offre un'occasione preziosa per chiudere con calma eventuali dettagli prima delle vacanze, senza aggiungere nuove incombenze. Proteggi la serata di oggi per iniziare a rallentare insieme ad Alicia e alla famiglia.</p>
+<p>Chiudiamo con la frase del giorno: La serenità di una festa si prepara nel modo in cui sappiamo chiudere con grazia i giorni che la precedono.</p>
+<p>Buon martedì, buon Red Day a Cathedral e buona vigilia della pausa del Ringraziamento!</p>
+]]></content:encoded>
       <pubDate>Tue, 24 Nov 2026 04:00:00 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-11-24</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-11-24.mp3" length="740592" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-11-24.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>123</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -183,9 +323,23 @@
       <title>Lunedì 23 novembre 2026 — L'inizio della settimana del Ringraziamento</title>
       <description>Meteo a Indianapolis, orario Green Day a Cathedral con classi di latino, Counseling Meeting, allenamento di squadra e Thanks for Giving Open House.</description>
       <itunes:summary>Meteo a Indianapolis, orario Green Day a Cathedral con classi di latino, Counseling Meeting, allenamento di squadra e Thanks for Giving Open House.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Meteo a Indianapolis, orario Green Day a Cathedral con classi di latino, Counseling Meeting, allenamento di squadra e Thanks for Giving Open House.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno Brian, e buon lunedì! Benvenuto a Buongiorno Indianapolis. Oggi è lunedì ventitré novembre duemilaventisei, ed entriamo ufficialmente nella settimana del Ringraziamento.</p>
+<p>Partiamo subito dal meteo. Dopo il passaggio del fronte freddo di ieri, oggi a Indianapolis ritroviamo un cielo prevalentemente soleggiato e terso, con zero probabilità di pioggia per tutta la giornata. Le temperature però segnano un netto ritorno alla realtà di fine novembre: il risveglio è fresco intorno a zero gradi Celsius, circa trenta gradi Fahrenheit, e la massima pomeridiana si fermerà attorno agli otto o nove gradi Celsius, cioè quarantasei o quarantotto gradi Fahrenheit, accompagnata da una brezza moderata intorno ai sedici chilometri orari. Ti conviene prendere un cappotto caldo, soprattutto per l'allenamento pomeridiano sul campo.</p>
+<p>Passiamo all'agenda di oggi, che è senza dubbio la giornata più intensa di questa settimana.</p>
+<p>A Cathedral seguiamo il ciclo Green da quaranta minuti. La mattinata inizia alle otto e trenta con il check-in a Loretto Hall, seguito alle nove e venti da Latino uno nell'aula duemiladuecento quattro. Alle dieci c'è un incastro da gestire tra il Counseling Meeting su Google Meet, dalle dieci alle undici, e un impegno familiare a Westfield dalle dieci alle dodici.</p>
+<p>Nel pomeriggio riprendono le lezioni con i due blocchi consecutivi di Latino quarto e AP Latin: dalle tredici e zero cinque alle tredici e quarantacinque in aula duemiladuecento quattro, e poi dalle tredici e cinquanta alle quattordici e trenta in biblioteca.</p>
+<p>Alle quindici e trenta scendi in campo a Cathedral per l'allenamento di squadra, fino alle diciassette, dedicato alla corsa lunga a ritmo facile tra i trenta e i cinquanta minuti in base al gruppo, più quattro allunghi da venti secondi. Infine, dalle diciassette e trenta alle diciannove e trenta, è in programma la serata Thanks for Giving Open House a Cathedral.</p>
+<p>Un piccolo spunto in linea con la filosofia Do Less, Be More: oggi è la vera giornata di lavoro pieno prima della pausa festiva. Gestisci in anticipo la sovrapposizione delle dieci e fai in modo di chiudere l'allenamento verso le diciassette senza fretta, perché già da domani il ritmo rallenterà drasticamente per lasciare spazio alla famiglia.</p>
+<p>Chiudiamo con la frase del giorno: La pazienza di affrontare con ordine una giornata intensa rende ancora più dolce la quiete che segue.</p>
+<p>Buon lunedì, buon lavoro a Cathedral e buona giornata!</p>
+]]></content:encoded>
       <pubDate>Mon, 23 Nov 2026 06:00:00 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-11-23</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-11-23.mp3" length="896544" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-11-23.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>149</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -195,9 +349,24 @@
       <title>Anteprima della Settimana del Ringraziamento (22–29 novembre 2026)</title>
       <description>Meteo a Indianapolis per la settimana del Ringraziamento, impegni della domenica e panoramica settimanale tra Cathedral, Butler University, squadra di corsa e famiglia.</description>
       <itunes:summary>Meteo a Indianapolis per la settimana del Ringraziamento, impegni della domenica e panoramica settimanale tra Cathedral, Butler University, squadra di corsa e famiglia.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Meteo a Indianapolis per la settimana del Ringraziamento, impegni della domenica e panoramica settimanale tra Cathedral, Butler University, squadra di corsa e famiglia.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno Brian, e buona domenica! Benvenuto a Buongiorno Indianapolis, lo speciale domenicale di anteprima della settimana. Oggi è domenica ventidue novembre duemilaventisei, vigilia della settimana del Ringraziamento.</p>
+<p>Partiamo subito dal meteo. Oggi a Indianapolis ci attende una mattinata asciutta con nuvolosità in aumento e massime ancora miti intorno ai diciotto o diciannove gradi Celsius, circa sessantacinque gradi Fahrenheit. Nel pomeriggio, soprattutto dopo l'una, arriveranno dei rovesci sparsi al passaggio di un fronte freddo, seguiti da un netto calo delle temperature nella notte fino a zero o tre gradi. Per tutta la settimana del Ringraziamento rientreremo nel clima tipico di fine novembre: lunedì e martedì saranno asciutti ma molto più freschi, con massime intorno ai sette gradi Celsius e minime vicine allo zero. Tra mercoledì e giovedì potrebbero esserci nubi e qualche sporadico piovasco, prima di un venerdì più asciutto.</p>
+<p>Per quanto riguarda gli impegni di oggi, domenica ventidue novembre, l'unico appuntamento in agenda è la Messa alle dieci del mattino alla chiesa di Christ the King, seguita da un pomeriggio completamente libero al riparo dalla pioggia.</p>
+<p>Diamo ora uno sguardo alla settimana entrante, da lunedì ventitré a domenica ventinove novembre.</p>
+<p>Lunedì ventitré sarà senza dubbio la giornata più intensa della settimana, con orario Green a scuola. Al mattino avrai il check-in alle otto e trenta e Latino uno alle nove e venti. Alle dieci c'è una sovrapposizione da gestire tra il Counseling Meeting e un impegno familiare a Westfield. Nel pomeriggio seguiranno i due blocchi di Latino quarto e AP Latin dalle tredici e zero cinque alle quattordici e trenta, poi l'allenamento in presenza di corsa alle quindici e trenta a Cathedral, e infine la serata Thanks for Giving Open House dalle diciassette e trenta alle diciannove e trenta.</p>
+<p>Martedì ventiquattro sarà un Red Day speciale a scuola, senza le tue regolari classi di latino e senza lezione serale a Butler. L'allenamento della squadra sarà individuale, On Your Own.</p>
+<p>Da mercoledì venticinque a venerdì ventisette si apre la pausa del Ringraziamento: nessuna lezione scolastica o universitaria. Mercoledì mattina compare solo il Team Meeting alle nove, utile verificare se è sospeso per le vacanze. Tutti gli allenamenti di squadra saranno in autonomia, compreso il tradizionale Turkey Trot di giovedì. Sabato ventotto sarà interamente libero, e domenica ventinove ci sarà la Messa alle dieci.</p>
+<p>Un piccolo spunto in linea con la filosofia Do Less, Be More: tutta l'intensità lavorativa si concentra lunedì. Sistemando in anticipo l'incastro delle dieci del mattino, potrai chiudere la giornata di lunedì con serenità e goderti davvero la pausa del Ringraziamento in famiglia da mercoledì fino a domenica, senza aprire la casella di lavoro.</p>
+<p>Chiudiamo con la frase del giorno: La gratitudine trasforma ciò che abbiamo in abbastanza, e trasforma una settimana di pausa in un ritorno a ciò che conta davvero.</p>
+<p>Buona domenica, buona Messa e a risentirci domattina!</p>
+]]></content:encoded>
       <pubDate>Sun, 22 Nov 2026 06:00:00 -0500</pubDate>
       <guid isPermaLink="false">buongiorno-indianapolis-2026-11-22</guid>
       <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-11-22.mp3" length="1113264" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-11-22.vtt" type="text/vtt" language="it-IT" rel="captions" />
       <itunes:duration>186</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
