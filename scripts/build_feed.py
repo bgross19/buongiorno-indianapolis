@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import email.utils
+import html
 import json
 import os
 import re
@@ -16,7 +17,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
-from datetime import datetime, time as dt_time
+from datetime import datetime, time as dt_time, timedelta
 from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
@@ -39,10 +40,12 @@ LOCAL_TZ = ZoneInfo("America/Indiana/Indianapolis")
 ITUNES_NS = "http://www.itunes.com/dtds/podcast-1.0.dtd"
 ATOM_NS = "http://www.w3.org/2005/Atom"
 CONTENT_NS = "http://purl.org/rss/1.0/modules/content/"
+PODCAST_NS = "https://podcastindex.org/namespace/1.0"
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 FENCE_RE = re.compile(r"^\s*```(?:json)?\s*\n?(.*?)\n?\s*```\s*$", re.DOTALL | re.IGNORECASE)
 KEY_RE = re.compile(r"([?&]key=)[^&\s\"']+")
+CONTENT_ENCODED_RE = re.compile(r"<content:encoded>(.*?)</content:encoded>", re.DOTALL)
 
 RETRY_HTTP_CODES = {429, 500, 502, 503, 504}
 DRIVE_RETRY_DELAYS = (1, 2, 4)
@@ -332,28 +335,118 @@ def load_episodes_from_drive(folder_id: str) -> list[Episode]:
     return list(by_date.values())
 
 
-async def _synthesize_episode(episode: Episode, mp3_path: Path, voice: str) -> None:
-    """Synthesize a single episode script to MP3 using edge-tts with retries."""
+def _format_vtt_timestamp(td: timedelta) -> str:
+    """Format a timedelta as strict WebVTT HH:MM:SS.mmm."""
+    total_ms = max(0, round(td.total_seconds() * 1000))
+    hours, rem_ms = divmod(total_ms, 3_600_000)
+    minutes, rem_ms = divmod(rem_ms, 60_000)
+    seconds, millis = divmod(rem_ms, 1000)
+    return f"{hours:02d}:{minutes:02d}:{seconds:02d}.{millis:03d}"
+
+
+def _cues_to_webvtt(cues: list[Any]) -> str:
+    """Convert edge-tts SubMaker cues into a valid UTF-8 WebVTT document."""
+    blocks: list[str] = ["WEBVTT"]
+    for cue in cues:
+        raw_text = str(getattr(cue, "content", "") or "").replace("\r\n", "\n").strip()
+        if not raw_text:
+            continue
+        lines = [line.strip() for line in raw_text.splitlines() if line.strip()]
+        if not lines:
+            continue
+        cleaned_lines = [
+            html.escape(line.replace("-->", "—>"), quote=False) for line in lines
+        ]
+        start_ts = _format_vtt_timestamp(cue.start)
+        end_ts = _format_vtt_timestamp(cue.end)
+        blocks.append(f"{start_ts} --> {end_ts}\n" + "\n".join(cleaned_lines))
+    return "\n\n".join(blocks) + "\n"
+
+
+async def _synthesize_episode(
+    episode: Episode,
+    mp3_path: Path,
+    vtt_path: Path,
+    voice: str,
+    *,
+    write_mp3: bool,
+    write_vtt: bool,
+) -> None:
+    """Synthesize MP3 audio and/or WebVTT transcript for an episode with retries."""
     import edge_tts  # Lazy import so --skip-tts works without edge-tts installed.
 
-    tmp_path = mp3_path.with_suffix(".mp3.tmp")
+    if not write_mp3 and not write_vtt:
+        return
+
+    tmp_mp3 = mp3_path.with_suffix(".mp3.tmp")
+    tmp_vtt = vtt_path.with_suffix(".vtt.tmp")
     attempts = len(TTS_RETRY_DELAYS) + 1
 
     for attempt in range(attempts):
         try:
-            if tmp_path.exists():
-                tmp_path.unlink()
-            communicate = edge_tts.Communicate(text=episode.script, voice=voice)
-            await communicate.save(str(tmp_path))
-            size = tmp_path.stat().st_size if tmp_path.exists() else 0
-            if size < MIN_MP3_BYTES:
-                raise RuntimeError(f"Synthesized MP3 too small ({size} bytes) for {episode.date}")
-            tmp_path.replace(mp3_path)
-            print(f"Synthesized {mp3_path.name} ({size} bytes)")
+            for tmp_file in (tmp_mp3, tmp_vtt):
+                if tmp_file.exists():
+                    tmp_file.unlink()
+
+            communicate = edge_tts.Communicate(
+                text=episode.script,
+                voice=voice,
+                boundary="SentenceBoundary",
+            )
+            submaker = edge_tts.SubMaker()
+
+            if write_mp3:
+                with tmp_mp3.open("wb") as audio_file:
+                    async for chunk in communicate.stream():
+                        chunk_type = chunk.get("type")
+                        if chunk_type == "audio":
+                            audio_file.write(chunk["data"])
+                        elif write_vtt and chunk_type in ("WordBoundary", "SentenceBoundary"):
+                            submaker.feed(chunk)
+            else:
+                async for chunk in communicate.stream():
+                    if write_vtt and chunk.get("type") in ("WordBoundary", "SentenceBoundary"):
+                        submaker.feed(chunk)
+
+            mp3_size = 0
+            if write_mp3:
+                mp3_size = tmp_mp3.stat().st_size if tmp_mp3.exists() else 0
+                if mp3_size < MIN_MP3_BYTES:
+                    raise RuntimeError(
+                        f"Synthesized MP3 too small ({mp3_size} bytes) for {episode.date}"
+                    )
+
+            vtt_size = 0
+            if write_vtt:
+                if not submaker.cues:
+                    raise RuntimeError(f"No subtitle cues returned for {episode.date}")
+                vtt_content = _cues_to_webvtt(submaker.cues)
+                if vtt_content.strip() == "WEBVTT":
+                    raise RuntimeError(f"Generated empty WebVTT transcript for {episode.date}")
+                tmp_vtt.write_text(vtt_content, encoding="utf-8")
+                vtt_size = tmp_vtt.stat().st_size if tmp_vtt.exists() else 0
+                if vtt_size <= 0:
+                    raise RuntimeError(f"Synthesized WebVTT empty for {episode.date}")
+
+            if write_mp3:
+                tmp_mp3.replace(mp3_path)
+            if write_vtt:
+                tmp_vtt.replace(vtt_path)
+
+            if write_mp3 and write_vtt:
+                print(
+                    f"Synthesized {mp3_path.name} ({mp3_size} bytes) "
+                    f"and {vtt_path.name} ({vtt_size} bytes)"
+                )
+            elif write_mp3:
+                print(f"Synthesized {mp3_path.name} ({mp3_size} bytes)")
+            else:
+                print(f"Synthesized transcript {vtt_path.name} ({vtt_size} bytes)")
             return
         except Exception as exc:
-            if tmp_path.exists():
-                tmp_path.unlink()
+            for tmp_file in (tmp_mp3, tmp_vtt):
+                if tmp_file.exists():
+                    tmp_file.unlink()
             if attempt < len(TTS_RETRY_DELAYS):
                 delay = TTS_RETRY_DELAYS[attempt]
                 print(
@@ -366,15 +459,29 @@ async def _synthesize_episode(episode: Episode, mp3_path: Path, voice: str) -> N
 
 
 async def synthesize_missing_episodes(
-    episodes: list[Episode], episodes_dir: Path, voice: str
+    episodes: list[Episode],
+    episodes_dir: Path,
+    transcripts_dir: Path,
+    voice: str,
 ) -> None:
-    """Synthesize MP3 audio for any episode not already present on disk."""
+    """Synthesize missing MP3 audio and/or WebVTT transcripts without overwriting existing files."""
     episodes_dir.mkdir(parents=True, exist_ok=True)
+    transcripts_dir.mkdir(parents=True, exist_ok=True)
     for episode in sorted(episodes, key=lambda ep: ep.date):
         mp3_path = episodes_dir / f"{episode.date}.mp3"
-        if mp3_path.is_file() and mp3_path.stat().st_size > 0:
+        vtt_path = transcripts_dir / f"{episode.date}.vtt"
+        need_mp3 = not (mp3_path.is_file() and mp3_path.stat().st_size > 0)
+        need_vtt = not (vtt_path.is_file() and vtt_path.stat().st_size > 0)
+        if not need_mp3 and not need_vtt:
             continue
-        await _synthesize_episode(episode, mp3_path, voice=voice)
+        await _synthesize_episode(
+            episode,
+            mp3_path,
+            vtt_path,
+            voice=voice,
+            write_mp3=need_mp3,
+            write_vtt=need_vtt,
+        )
 
 
 def get_mp3_duration_seconds(path: Path) -> int:
@@ -464,15 +571,35 @@ def _ns(namespace: str, tag: str) -> str:
     return f"{{{namespace}}}{tag}"
 
 
+def _format_show_notes_html(episode: Episode) -> str:
+    """Render episode summary and full formatted Italian transcript as HTML."""
+    parts = [f"<p>{html.escape(episode.description, quote=False)}</p>", "<h3>Trascrizione</h3>"]
+    for paragraph in re.split(r"\n\s*\n", episode.script.strip()):
+        lines = [
+            html.escape(line.strip(), quote=False)
+            for line in paragraph.splitlines()
+            if line.strip()
+        ]
+        if lines:
+            parts.append(f"<p>{'<br />'.join(lines)}</p>")
+    return "\n".join(parts)
+
+
 def build_feed_xml(
     episodes: list[Episode],
     episodes_dir: Path,
     site_base_url: str,
+    transcripts_dir: Path | None = None,
 ) -> ET.ElementTree:
-    """Build RSS 2.0 + iTunes podcast XML tree sorted newest-first."""
+    """Build RSS 2.0 + iTunes + Podcasting 2.0 XML tree sorted newest-first."""
     ET.register_namespace("itunes", ITUNES_NS)
     ET.register_namespace("atom", ATOM_NS)
     ET.register_namespace("content", CONTENT_NS)
+    ET.register_namespace("podcast", PODCAST_NS)
+
+    transcripts_root = (
+        transcripts_dir if transcripts_dir is not None else episodes_dir.parent / "transcripts"
+    )
 
     base = site_base_url.rstrip("/")
     cover_url = f"{base}/cover.jpg"
@@ -538,6 +665,7 @@ def build_feed_xml(
         ET.SubElement(item, "title").text = episode.title
         ET.SubElement(item, "description").text = episode.description
         ET.SubElement(item, _ns(ITUNES_NS, "summary")).text = episode.description
+        ET.SubElement(item, _ns(CONTENT_NS, "encoded")).text = _format_show_notes_html(episode)
         ET.SubElement(item, "pubDate").text = episode.pub_date_str
         ET.SubElement(item, "guid", {"isPermaLink": "false"}).text = (
             f"buongiorno-indianapolis-{episode.date}"
@@ -551,6 +679,18 @@ def build_feed_xml(
                 "type": "audio/mpeg",
             },
         )
+        vtt_path = transcripts_root / f"{episode.date}.vtt"
+        if vtt_path.is_file() and vtt_path.stat().st_size > 0:
+            ET.SubElement(
+                item,
+                _ns(PODCAST_NS, "transcript"),
+                {
+                    "url": f"{base}/transcripts/{episode.date}.vtt",
+                    "type": "text/vtt",
+                    "language": PODCAST_LANGUAGE,
+                    "rel": "captions",
+                },
+            )
         duration_sec = get_mp3_duration_seconds(mp3_path)
         if duration_sec > 0:
             ET.SubElement(item, _ns(ITUNES_NS, "duration")).text = str(duration_sec)
@@ -563,12 +703,25 @@ def build_feed_xml(
     return tree
 
 
+def serialize_feed_xml(tree: ET.ElementTree) -> str:
+    """Serialize RSS tree to UTF-8 XML with CDATA-wrapped <content:encoded> blocks."""
+    xml_body = ET.tostring(tree.getroot(), encoding="unicode")
+
+    def _wrap_cdata(match: re.Match[str]) -> str:
+        inner_html = html.unescape(match.group(1)).replace("]]>", "]]]]><![CDATA[>")
+        return f"<content:encoded><![CDATA[\n{inner_html}\n]]></content:encoded>"
+
+    xml_body = CONTENT_ENCODED_RE.sub(_wrap_cdata, xml_body)
+    content = f'<?xml version="1.0" encoding="UTF-8"?>\n{xml_body}\n'
+    ET.fromstring(content)
+    return content
+
+
 def write_feed_atomically(tree: ET.ElementTree, output_path: Path) -> None:
     """Write formatted UTF-8 XML feed atomically via a temporary file."""
     output_path.parent.mkdir(parents=True, exist_ok=True)
     tmp_path = output_path.with_suffix(".xml.tmp")
-    xml_body = ET.tostring(tree.getroot(), encoding="unicode")
-    content = f'<?xml version="1.0" encoding="UTF-8"?>\n{xml_body}\n'
+    content = serialize_feed_xml(tree)
     tmp_path.write_text(content, encoding="utf-8")
     tmp_path.replace(output_path)
 
@@ -589,6 +742,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         type=Path,
         default=repo_root / "episodes",
         help="Directory for synthesized <date>.mp3 files (default: <repo>/episodes).",
+    )
+    parser.add_argument(
+        "--transcripts-dir",
+        type=Path,
+        default=repo_root / "transcripts",
+        help="Directory for synthesized <date>.vtt files (default: <repo>/transcripts).",
     )
     parser.add_argument(
         "--output",
@@ -612,9 +771,21 @@ def main(argv: list[str] | None = None) -> int:
         episodes = load_episodes_from_drive(DRIVE_FOLDER_ID)
 
     if not args.skip_tts:
-        asyncio.run(synthesize_missing_episodes(episodes, args.episodes_dir, voice=VOICE))
+        asyncio.run(
+            synthesize_missing_episodes(
+                episodes,
+                args.episodes_dir,
+                args.transcripts_dir,
+                voice=VOICE,
+            )
+        )
 
-    tree = build_feed_xml(episodes, args.episodes_dir, site_base_url=SITE_BASE_URL)
+    tree = build_feed_xml(
+        episodes,
+        args.episodes_dir,
+        site_base_url=SITE_BASE_URL,
+        transcripts_dir=args.transcripts_dir,
+    )
     write_feed_atomically(tree, args.output)
     published_count = len(tree.getroot().findall("./channel/item"))
     print(f"Wrote {args.output} with {published_count} episode(s).")
