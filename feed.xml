@@ -6,7 +6,7 @@
     <atom:link href="https://bgross19.github.io/buongiorno-indianapolis/feed.xml" rel="self" type="application/rss+xml" />
     <language>it-IT</language>
     <description>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 04:11:30 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:03:26 -0500</lastBuildDate>
     <itunes:author>Brian Gross</itunes:author>
     <itunes:summary>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,24 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Buongiorno, Indianapolis! — Martedì 8 dicembre 2026</title>
+      <description>Martedì soleggiato e asciutto a Indianapolis, Blue Day da sessantacinque minuti a Cathedral con Latino uno, riunione EdTech del secondo trimestre e lezione serale alla Butler University.</description>
+      <itunes:summary>Martedì soleggiato e asciutto a Indianapolis, Blue Day da sessantacinque minuti a Cathedral con Latino uno, riunione EdTech del secondo trimestre e lezione serale alla Butler University.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Martedì soleggiato e asciutto a Indianapolis, Blue Day da sessantacinque minuti a Cathedral con Latino uno, riunione EdTech del secondo trimestre e lezione serale alla Butler University.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata di oggi di Buongiorno, Indianapolis! È martedì otto dicembre duemilaventisei. Partiamo subito dalle previsioni del tempo per la nostra città. Ci aspetta una giornata splendida, completamente soleggiata e asciutta, con zero percento di probabilità di pioggia. L'alba è gelida: siamo intorno ai ventotto o ventinove gradi Fahrenheit, circa meno due gradi Celsius, con una temperatura percepita tra ventuno e venticinque gradi, quindi copriti bene per uscire presto. Nel pomeriggio però il sole porterà la massima fino a cinquanta gradi Fahrenheit, ovvero dieci gradi Celsius, accompagnata da una brezza leggera da sudovest tra quattro e otto miglia orarie. In serata il cielo resterà sereno, con un nuovo calo verso i trentatré gradi Fahrenheit e una minima notturna di ventotto gradi. Passiamo ora alla tua agenda di oggi, che è la giornata più densa della settimana. A Cathedral è in programma un Blue Day con moduli da sessantacinque minuti: dopo il Period Zero delle sette e cinque, si seguono i periodi uno, dieci, due, tre e quattro. La tua mattinata si apre dalle otto e trenta alle nove con il Loretto Hall Check In. Dalle undici e cinque alle dodici e cinquantacinque insegni il secondo periodo di Latino primo nella stanza duemiladuecentoquattro. Il terzo e il quarto periodo pomeridiano, dalle tredici alle quindici e quindici, sono liberi da lezioni in aula, ma subito dopo la campanella finale, alle quindici e quindici, è prevista la riunione trimestrale del team EdTech: attenzione perché in calendario compaiono due inviti paralleli su Google Meet, uno fino alle sedici e quindici e uno fino alle sedici, quindi ti conviene verificare in giornata quale link userà il gruppo. Alle sedici e quarantacinque fino alle diciotto chiudi la giornata alla Butler University con la lezione di Latino centouno sul capitolo quindici, dedicata al ripasso delle desinenze personali e dei pronomi. Per quanto riguarda la squadra, il martedì prevede una corsa facile in autonomia, dai ventitré ai trentacinque minuti a seconda del gruppo, con la routine Alpha Easy. Sui calendari Family, Family CC e Alicia Work Schedule non risultano altri impegni oggi, mentre tra le attività resta ancora aperta la voce per dare Simparico Trio, oltre alla lettera per il Cathedral Senior Retreat. Per lo spunto Do Less, Be More di oggi: visto il passaggio stretto tra la riunione EdTech delle quindici e quindici e la lezione alla Butler delle sedici e quarantacinque, usa i periodi tre e quattro liberi per preparare tutto in anticipo e partecipa alla riunione già pronto a partire, così da non trasformare il pomeriggio in una corsa contro il tempo. Chiudiamo con la frase del giorno, di Orazio: Carpe diem, cogli il giorno presente, confidando il meno possibile nel domani. Buona giornata, Brian, e a domani!</p>
+]]></content:encoded>
+      <pubDate>Tue, 08 Dec 2026 04:03:26 -0500</pubDate>
+      <guid isPermaLink="false">buongiorno-indianapolis-2026-12-08</guid>
+      <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-08.mp3" length="1073664" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-08.vtt" type="text/vtt" language="it-IT" rel="captions" />
+      <itunes:duration>179</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://bgross19.github.io/buongiorno-indianapolis/cover.jpg" />
+    </item>
     <item>
       <title>Buongiorno, Indianapolis! — Lunedì 7 dicembre 2026</title>
       <description>Lunedì fresco e soleggiato a Indianapolis, Red Day a Cathedral senza lezioni di latino e allenamento pomeridiano di Long Run con la squadra.</description>
