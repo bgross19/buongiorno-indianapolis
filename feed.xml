@@ -6,7 +6,7 @@
     <atom:link href="https://bgross19.github.io/buongiorno-indianapolis/feed.xml" rel="self" type="application/rss+xml" />
     <language>it-IT</language>
     <description>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 04:03:26 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:15:08 -0500</lastBuildDate>
     <itunes:author>Brian Gross</itunes:author>
     <itunes:summary>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,24 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Buongiorno, Indianapolis! — Mercoledì 9 dicembre 2026</title>
+      <description>Mercoledì freddo e asciutto a Indianapolis, Gold Day da sessantacinque minuti a Cathedral con Latino quarto e AP, visita ostetrica di famiglia, pranzo con Javy e ripetute sui mille metri nel pomeriggio.</description>
+      <itunes:summary>Mercoledì freddo e asciutto a Indianapolis, Gold Day da sessantacinque minuti a Cathedral con Latino quarto e AP, visita ostetrica di famiglia, pranzo con Javy e ripetute sui mille metri nel pomeriggio.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Mercoledì freddo e asciutto a Indianapolis, Gold Day da sessantacinque minuti a Cathedral con Latino quarto e AP, visita ostetrica di famiglia, pranzo con Javy e ripetute sui mille metri nel pomeriggio.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata di oggi di Buongiorno, Indianapolis! È mercoledì nove dicembre duemilaventisei. Partiamo dalle previsioni del tempo per la nostra città. Ci attende una giornata fredda ma asciutta, con cielo sereno all'alba intorno ai ventisei o trenta gradi Fahrenheit, circa meno due gradi Celsius, qualche schiarita tra le otto e le dieci del mattino e poi cielo nuvoloso dalle undici fino al tardo pomeriggio, prima di tornare sereno in serata. La probabilità di precipitazioni resta bassissima, attorno al dieci percento. Nel pomeriggio la massima toccherà i quarantaquattro gradi Fahrenheit, circa sette gradi Celsius, con vento molto debole da sud tra tre e cinque miglia orarie, mentre in serata si tornerà sui trentaquattro gradi Fahrenheit. Passiamo ora alla tua agenda di oggi, che presenta alcuni incastri da gestire con attenzione. A Cathedral è un Gold Day con moduli da sessantacinque minuti: dopo il Period Zero delle sette e cinque, si seguono i periodi cinque, dieci, sei, sette e otto. La mattinata scolastica prevede il Loretto Hall Check In dalle otto e trenta alle nove e il Team Meeting del gruppo tecnologico dalle nove alle dieci, per il quale risulti ancora in stato provvisorio. In contemporanea, sul calendario Family, dalle otto e quarantacinque alle dieci e quarantacinque è fissato l'appuntamento ostetrico delle nove e quindici con Naomi. A seguire, dalle undici e cinque alle dodici e cinquantacinque hai in orario il sesto periodo di Latino quarto e quinto AP nella stanza duemiladuecentoquattro, ma sul calendario personale compare anche un pranzo con Javy dalle undici alle undici e quarantacinque che si sovrappone all'inizio della lezione: verifica subito come gestire questa fascia prima di metà mattinata. Nel pomeriggio insegni poi il settimo periodo di Latino quarto e quinto AP in biblioteca, dalle tredici alle quattordici e cinque, mentre l'ottavo periodo, dalle quattordici e dieci alle quindici e quindici, resta libero. Alle quindici e trenta fino alle diciassette sei a Cathedral High School per il CIXC Practice del mercoledì dedicato alle ripetute in soglia: dieci minuti di riscaldamento, quattro volte mille metri a ritmo Tempo Low, dieci minuti di defaticamento, cinque allunghi da venti secondi a ritmo cinque chilometri e la routine Alpha Hard. Sui calendari Family CC e Alicia Work Schedule non ci sono altri impegni oggi, mentre tra le attività risultano ancora aperte la voce per dare Simparico Trio e la lettera per il Cathedral Senior Retreat. Per lo spunto Do Less, Be More di oggi: con due blocchi sovrapposti tra mattina e pranzo, non cercare di incastrare tutto di corsa. Scegli subito quale impegno ha la priorità reale e lascia spazio di recupero nell'ottavo periodo libero prima delle ripetute pomeridiane. Chiudiamo con la frase del giorno, di Seneca: Non abbiamo poco tempo, ma ne sprechiamo molto. Buona giornata, Brian, e a domani!</p>
+]]></content:encoded>
+      <pubDate>Wed, 09 Dec 2026 04:15:08 -0500</pubDate>
+      <guid isPermaLink="false">buongiorno-indianapolis-2026-12-09</guid>
+      <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-09.mp3" length="1095120" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-09.vtt" type="text/vtt" language="it-IT" rel="captions" />
+      <itunes:duration>183</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://bgross19.github.io/buongiorno-indianapolis/cover.jpg" />
+    </item>
     <item>
       <title>Buongiorno, Indianapolis! — Martedì 8 dicembre 2026</title>
       <description>Martedì soleggiato e asciutto a Indianapolis, Blue Day da sessantacinque minuti a Cathedral con Latino uno, riunione EdTech del secondo trimestre e lezione serale alla Butler University.</description>
