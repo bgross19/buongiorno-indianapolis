@@ -6,7 +6,7 @@
     <atom:link href="https://bgross19.github.io/buongiorno-indianapolis/feed.xml" rel="self" type="application/rss+xml" />
     <language>it-IT</language>
     <description>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 04:15:08 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:25:06 -0500</lastBuildDate>
     <itunes:author>Brian Gross</itunes:author>
     <itunes:summary>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,24 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Buongiorno, Indianapolis! — Giovedì 10 dicembre 2026</title>
+      <description>Giovedì nuvoloso con possibile pioggia debole tra tardo pomeriggio e sera a Indianapolis, Blue Day da ottantacinque minuti a Cathedral con Latino uno e lezione di ripasso di Saturnalia alla Butler University.</description>
+      <itunes:summary>Giovedì nuvoloso con possibile pioggia debole tra tardo pomeriggio e sera a Indianapolis, Blue Day da ottantacinque minuti a Cathedral con Latino uno e lezione di ripasso di Saturnalia alla Butler University.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Giovedì nuvoloso con possibile pioggia debole tra tardo pomeriggio e sera a Indianapolis, Blue Day da ottantacinque minuti a Cathedral con Latino uno e lezione di ripasso di Saturnalia alla Butler University.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata di oggi di Buongiorno, Indianapolis! È giovedì dieci dicembre duemilaventisei. Partiamo dalle previsioni del tempo per la nostra città. Dopo una prima mattina serena e fredda intorno ai trentuno o trentadue gradi Fahrenheit, circa zero gradi Celsius, con una temperatura percepita attorno ai venticinque gradi, il cielo diventerà nuvoloso dalle nove fino al pomeriggio, con una massima di quarantotto gradi Fahrenheit, circa nove gradi Celsius, e vento leggero da sud intorno alle cinque miglia orarie. Attenzione però tra la fine del pomeriggio e la serata: è attesa una probabilità del venti fino al trenta percento di pioggia debole tra le sedici e le ventuno, proprio negli orari di spostamento verso la Butler University, accompagnata da vento da nordovest in rinforzo intorno alle dieci o undici miglia orarie e un calo serale sui quaranta gradi Fahrenheit. Passiamo ora alla tua agenda di oggi. A Cathedral è un Blue Day con moduli da ottantacinque minuti: dopo il Period Zero delle sette e cinque, la giornata segue i periodi uno, due, tre e quattro. Il tuo primo impegno è dalle otto e trenta alle nove con il Loretto Hall Check In. Dalle dieci e cinque alle undici e trenta insegni il secondo periodo di Latino primo nella stanza duemiladuecentoquattro. Il resto della giornata scolastica, con il terzo e il quarto periodo dalle undici e trentacinque alle quindici e quindici, è completamente libero da lezioni e riunioni. Nel tardo pomeriggio, dalle sedici e quarantacinque alle diciotto, chiudi alla Butler University con una lezione speciale di Latino centouno dedicata ai Saturnalia e al ripasso grammaticale completo dei capitoli dal primo al quindicesimo. Per la squadra, il giovedì prevede una corsa facile in autonomia, dai ventitré ai trentacinque minuti a seconda del gruppo, abbinata alla routine di core. Sui calendari Family, Family CC e Alicia Work Schedule non ci sono altri impegni oggi, mentre tra le attività restano aperte la voce per dare Simparico Trio e la lettera per il Cathedral Senior Retreat. Per lo spunto Do Less, Be More di oggi: con l'intero pomeriggio scolastico libero dalle undici e trenta alle quindici e quindici e zero riunioni, proteggi quel tempo per chiudere con calma il lavoro della settimana prima di partire per la Butler, lasciandoti spazio per goderti il clima festoso dei Saturnalia in aula. Chiudiamo con la frase del giorno, di Orazio: Mescola un pizzico di follia alla tua saggezza; è bello perdere il senno al momento giusto. Io Saturnalia, Brian, buona giornata e a domani!</p>
+]]></content:encoded>
+      <pubDate>Thu, 10 Dec 2026 04:25:06 -0500</pubDate>
+      <guid isPermaLink="false">buongiorno-indianapolis-2026-12-10</guid>
+      <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-10.mp3" length="954576" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-10.vtt" type="text/vtt" language="it-IT" rel="captions" />
+      <itunes:duration>159</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://bgross19.github.io/buongiorno-indianapolis/cover.jpg" />
+    </item>
     <item>
       <title>Buongiorno, Indianapolis! — Mercoledì 9 dicembre 2026</title>
       <description>Mercoledì freddo e asciutto a Indianapolis, Gold Day da sessantacinque minuti a Cathedral con Latino quarto e AP, visita ostetrica di famiglia, pranzo con Javy e ripetute sui mille metri nel pomeriggio.</description>
