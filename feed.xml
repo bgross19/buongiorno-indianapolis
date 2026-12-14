@@ -6,7 +6,7 @@
     <atom:link href="https://bgross19.github.io/buongiorno-indianapolis/feed.xml" rel="self" type="application/rss+xml" />
     <language>it-IT</language>
     <description>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 04:05:40 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:19:58 -0500</lastBuildDate>
     <itunes:author>Brian Gross</itunes:author>
     <itunes:summary>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,24 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Buongiorno, Indianapolis! — Lunedì 14 dicembre 2026</title>
+      <description>Lunedì freddo con pioggia e possibile neve nel pomeriggio a Indianapolis, Green Day a Cathedral con tutte e tre le classi di latino, Academic Team Meeting e corsa personale dopo scuola.</description>
+      <itunes:summary>Lunedì freddo con pioggia e possibile neve nel pomeriggio a Indianapolis, Green Day a Cathedral con tutte e tre le classi di latino, Academic Team Meeting e corsa personale dopo scuola.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Lunedì freddo con pioggia e possibile neve nel pomeriggio a Indianapolis, Green Day a Cathedral con tutte e tre le classi di latino, Academic Team Meeting e corsa personale dopo scuola.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata del lunedì di Buongiorno, Indianapolis! Oggi è lunedì quattordici dicembre duemilaventisei. Partiamo subito dalle previsioni del tempo per la nostra città, perché oggi serve attrezzarsi bene. Ci aspetta un lunedì freddo, ventoso e bagnato: in queste prime ore sta già piovendo con probabilità al novantotto percento e temperatura intorno ai trentotto gradi Fahrenheit, circa tre gradi Celsius, ma percepita sui trenta gradi per il vento da nord e nordest fino a quindici miglia orarie. Nel corso della giornata la temperatura scenderà lentamente verso i trentaquattro o trentacinque gradi Fahrenheit, circa uno o due gradi Celsius, con pioggia in attenuazione attorno all'ora di pranzo ma in trasformazione in pioggia mista a neve tra le sedici e le diciassette, proprio al termine della tua corsa pomeridiana, seguita da rovesci nevosi in serata con minima notturna a trentuno gradi Fahrenheit. Passiamo ora alla tua agenda di oggi, che apre la settimana degli esami finali con la giornata scolastica più intensa. A Cathedral è un Green Day con moduli da quaranta minuti, quindi dopo il Period Zero delle sette e cinque si susseguono tutti gli otto periodi. Inizi dalle otto e trenta alle nove con il Loretto Hall Check In. Dalle nove e venti alle dieci insegni il secondo periodo di Latino primo nella stanza duemiladuecentoquattro. Subito dopo, dalle dieci e quindici alle dodici e quindici, sei collegato su Google Meet per l'Academic Team Meeting. Dopo la pausa del quinto periodo, dalle tredici e cinque alle tredici e quarantacinque insegni il sesto periodo di Latino quarto e quinto AP nella stanza duemiladuecentoquattro, e a ruota, dalle tredici e cinquanta alle quattordici e trenta, il settimo periodo in biblioteca. L'ottavo periodo, dalle quattordici e trentacinque alle quindici e quindici, è libero. Appena suona la campanella, sul calendario personale hai inserito la tua corsa dalle quindici e quindici alle sedici: visto il vento freddo da nord e l'arrivo di pioggia e neve verso le sedici, copriti a strati e valuta se anticiparla leggermente o correre su tapis roulant. Sul calendario Family compare inoltre un appuntamento di fisioterapia dalle nove alle dieci, mentre non ci sono allenamenti della squadra questa settimana. Tra le attività restano aperte la voce per dare Simparico Trio e la lettera per il Cathedral Senior Retreat. Per lo spunto Do Less, Be More di oggi: con tutte e tre le classi e due ore di riunione, usa l'ottavo periodo libero dalle quattordici e trentacinque alle quindici e quindici per chiudere completamente la giornata scolastica, poi stacca la testa e goditi la corsa senza pensare al lavoro. Chiudiamo con la frase del giorno, di Marco Aurelio: La felicità della tua vita dipende dalla qualità dei tuoi pensieri. Buon lunedì e buona settimana degli esami, Brian!</p>
+]]></content:encoded>
+      <pubDate>Mon, 14 Dec 2026 04:19:58 -0500</pubDate>
+      <guid isPermaLink="false">buongiorno-indianapolis-2026-12-14</guid>
+      <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-14.mp3" length="1065024" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-14.vtt" type="text/vtt" language="it-IT" rel="captions" />
+      <itunes:duration>178</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://bgross19.github.io/buongiorno-indianapolis/cover.jpg" />
+    </item>
     <item>
       <title>Buongiorno, Indianapolis! — Anteprima della Settimana (Domenica 13 dicembre 2026)</title>
       <description>Domenica nuvolosa con finestra asciutta per la Messa a Indianapolis e panoramica della settimana degli esami finali a Cathedral e alla Butler University dal quattordici al venti dicembre.</description>
