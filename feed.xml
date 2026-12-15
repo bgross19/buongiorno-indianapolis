@@ -6,7 +6,7 @@
     <atom:link href="https://bgross19.github.io/buongiorno-indianapolis/feed.xml" rel="self" type="application/rss+xml" />
     <language>it-IT</language>
     <description>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 04:19:58 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:11:31 -0500</lastBuildDate>
     <itunes:author>Brian Gross</itunes:author>
     <itunes:summary>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,24 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Buongiorno, Indianapolis! — Martedì 15 dicembre 2026</title>
+      <description>Martedì freddo ma asciutto a Indianapolis, esame finale di Latino primo a Cathedral e grande esame finale serale di Latino centouno alla Butler University.</description>
+      <itunes:summary>Martedì freddo ma asciutto a Indianapolis, esame finale di Latino primo a Cathedral e grande esame finale serale di Latino centouno alla Butler University.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Martedì freddo ma asciutto a Indianapolis, esame finale di Latino primo a Cathedral e grande esame finale serale di Latino centouno alla Butler University.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata di oggi di Buongiorno, Indianapolis! È martedì quindici dicembre duemilaventisei. Partiamo dalle previsioni del tempo per la nostra città. Ci aspetta una giornata tipicamente invernale, fredda ma sostanzialmente asciutta: la probabilità di precipitazioni è appena al quindici percento, con al massimo qualche fiocco isolato trascurabile. La mattina parte sotto zero intorno ai ventinove o trenta gradi Fahrenheit, circa meno uno o meno due gradi Celsius, con una temperatura percepita tra ventitré e venticinque gradi e cielo nuvoloso. Nel pomeriggio la massima salirà appena fino a trentaquattro gradi Fahrenheit, ovvero un grado Celsius, con qualche schiarita parziale tra le quindici e le diciassette e vento leggero da nordovest poi da ovest tra quattro e sei miglia orarie. In serata si tornerà intorno ai trenta gradi Fahrenheit con cielo parzialmente nuvoloso. Passiamo ora alla tua agenda di oggi, che è la giornata centrale degli esami finali. La mattina si apre presto sul calendario personale, dalle sei e trenta alle sette e quindici, con la sessione di Weight Training. A Cathedral inizia la settimana dei Finals con l'orario dedicato ai periodi uno e due: il primo periodo va dalle nove alle dieci e trentacinque, mentre il secondo va dalle dieci e quarantacinque alle dodici e quindici. Dalle otto e trenta alle nove hai il Loretto Hall Check In, e poi dalle dieci e quarantacinque alle dodici e quindici somministri l'esame finale di Latino primo nella stanza duemiladuecentoquattro. Terminato l'esame di metà giornata, il primo pomeriggio ti offre una pausa ideale: dalle tredici alle tredici e quarantacinque hai programmato la tua corsa personale. Ricordati di coprirti bene perché farà freddo intorno ai trentatré gradi Fahrenheit. Dalle sedici alle venti, infine, c'è il momento più importante della tua giornata: l'esame finale di Latino centouno alla Butler University. Non ci sono allenamenti della squadra questa settimana, né altri impegni su Family, Family CC o Alicia Work Schedule. Tra le attività restano aperte la voce per dare Simparico Trio e la lettera per il Cathedral Senior Retreat. Per lo spunto Do Less, Be More di oggi: con due esami da gestire tra mattina e sera, usa la corsa delle tredici come stacco netto tra Cathedral e Butler, poi proteggi il tempo tra le quattordici e le sedici per riposare la mente prima del blocco serale di quattro ore. Chiudiamo con la frase del giorno, di Virgilio: Possunt quia posse videntur — possono coloro che credono di potere. Buona giornata e in bocca al lupo per i tuoi esami, Brian!</p>
+]]></content:encoded>
+      <pubDate>Tue, 15 Dec 2026 04:11:31 -0500</pubDate>
+      <guid isPermaLink="false">buongiorno-indianapolis-2026-12-15</guid>
+      <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-15.mp3" length="989568" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-15.vtt" type="text/vtt" language="it-IT" rel="captions" />
+      <itunes:duration>165</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://bgross19.github.io/buongiorno-indianapolis/cover.jpg" />
+    </item>
     <item>
       <title>Buongiorno, Indianapolis! — Lunedì 14 dicembre 2026</title>
       <description>Lunedì freddo con pioggia e possibile neve nel pomeriggio a Indianapolis, Green Day a Cathedral con tutte e tre le classi di latino, Academic Team Meeting e corsa personale dopo scuola.</description>
