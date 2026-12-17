@@ -6,7 +6,7 @@
     <atom:link href="https://bgross19.github.io/buongiorno-indianapolis/feed.xml" rel="self" type="application/rss+xml" />
     <language>it-IT</language>
     <description>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 04:27:51 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:09:25 -0500</lastBuildDate>
     <itunes:author>Brian Gross</itunes:author>
     <itunes:summary>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,24 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Buongiorno, Indianapolis! — Giovedì 17 dicembre 2026</title>
+      <description>Giovedì nuvoloso con possibile pioggia debole e fiocchi nel pomeriggio a Indianapolis, esame finale di Latino quarto e AP a Cathedral, check-in di leadership e festa natalizia dei docenti.</description>
+      <itunes:summary>Giovedì nuvoloso con possibile pioggia debole e fiocchi nel pomeriggio a Indianapolis, esame finale di Latino quarto e AP a Cathedral, check-in di leadership e festa natalizia dei docenti.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Giovedì nuvoloso con possibile pioggia debole e fiocchi nel pomeriggio a Indianapolis, esame finale di Latino quarto e AP a Cathedral, check-in di leadership e festa natalizia dei docenti.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata di oggi di Buongiorno, Indianapolis! È giovedì diciassette dicembre duemilaventisei. Partiamo dalle previsioni del tempo per la nostra città. Ci aspetta un giovedì nuvoloso e freddo, con temperature in lieve risalita rispetto a ieri: la mattina parte intorno ai trentatré o trentaquattro gradi Fahrenheit, circa uno grado Celsius, ma con una temperatura percepita attorno ai ventisette gradi per il vento da sud e sudest tra le sei e le otto miglia orarie. Nel pomeriggio la massima toccherà i trentasette gradi Fahrenheit, circa tre gradi Celsius, con cielo coperto e una probabilità del venti fino al ventisei percento di pioggia leggera tra le tredici e le quattordici, seguita da possibili rovesci nevosi deboli tra le quindici e le sedici. In serata il vento ruoterà da ovest e nordovest intorno alle nove o dieci miglia orarie, con cielo nuvoloso e un calo verso i trentaquattro gradi Fahrenheit e una minima notturna sui trentuno gradi. Passiamo ora alla tua agenda di oggi. La mattinata si apre sul calendario personale dalle sei e trenta alle sette e quindici con il tuo allenamento di Weight Training. A Cathedral è giorno di Finals cinque e sei, con il quinto periodo dalle nove alle dieci e trentacinque e il sesto dalle dieci e quarantacinque alle dodici e quindici. Dalle nove alle nove e quindici hai lo Stand Up Leadership check-in su Google Meet, organizzato da Rob Bridges. Poi, dalle dieci e quarantacinque alle dodici e quindici, somministri l'esame finale di Latino quarto e quinto AP nella stanza duemiladuecentoquattro. Subito dopo, dalle dodici e trenta alle quindici, ti aspetta un bel momento di comunità: la Messa, il pranzo e la celebrazione natalizia per i docenti. Ottima notizia anche sul calendario personale: la vecchia lezione serale di Latino centouno alla Butler non è più in agenda, quindi il tardo pomeriggio e la sera sono completamente liberi. Non ci sono allenamenti della squadra questa settimana, né altri impegni su Family, Alicia Work Schedule o sugli altri calendari attivi, e anche la lista delle attività resta vuota. Per lo spunto Do Less, Be More di oggi: con l'esame della Butler già alle spalle e la celebrazione natalizia a scuola che chiude il pomeriggio, goditi fino in fondo il pranzo e la Messa con i colleghi, poi rientra a casa senza portare lavoro con te per ricaricare le energie in vista dell'ultimo esame di domani mattina. Chiudiamo con la frase del giorno, di Orazio: Carpe diem, quam minimum credula postero — cogli il giorno, confidando il meno possibile nel domani. Buona giornata e buona festa natalizia, Brian!</p>
+]]></content:encoded>
+      <pubDate>Thu, 17 Dec 2026 04:09:25 -0500</pubDate>
+      <guid isPermaLink="false">buongiorno-indianapolis-2026-12-17</guid>
+      <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-17.mp3" length="992448" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-17.vtt" type="text/vtt" language="it-IT" rel="captions" />
+      <itunes:duration>165</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://bgross19.github.io/buongiorno-indianapolis/cover.jpg" />
+    </item>
     <item>
       <title>Buongiorno, Indianapolis! — Mercoledì 16 dicembre 2026</title>
       <description>Mercoledì freddo ma soleggiato a Indianapolis, pausa dagli esami in aula a Cathedral con correzione dei finali di Latino centouno, riunione EdTech, colloquio di fine anno con Gary Spurgin e corsa pomeridiana.</description>
