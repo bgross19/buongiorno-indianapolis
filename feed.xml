@@ -6,7 +6,7 @@
     <atom:link href="https://bgross19.github.io/buongiorno-indianapolis/feed.xml" rel="self" type="application/rss+xml" />
     <language>it-IT</language>
     <description>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 04:09:25 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:23:54 -0500</lastBuildDate>
     <itunes:author>Brian Gross</itunes:author>
     <itunes:summary>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,24 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Buongiorno, Indianapolis! — Venerdì 18 dicembre 2026</title>
+      <description>Venerdì freddo e nuvoloso con bassa probabilità di fiocchi a Indianapolis, sessione pomeridiana di recupero esami finali e avvio del fine settimana pre-natalizio.</description>
+      <itunes:summary>Venerdì freddo e nuvoloso con bassa probabilità di fiocchi a Indianapolis, sessione pomeridiana di recupero esami finali e avvio del fine settimana pre-natalizio.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Venerdì freddo e nuvoloso con bassa probabilità di fiocchi a Indianapolis, sessione pomeridiana di recupero esami finali e avvio del fine settimana pre-natalizio.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata del venerdì di Buongiorno, Indianapolis! Oggi è venerdì diciotto dicembre duemilaventisei. Partiamo subito dalle previsioni del tempo per la nostra città. Ci aspetta un venerdì freddo e prevalentemente nuvoloso, ma con pochissime precipitazioni: dopo un rapido passaggio di possibili fiocchi intorno alle quattro del mattino al venti percento, per il resto della giornata la probabilità resterà molto bassa, attorno al dieci percento, quindi sostanzialmente asciutta. Le temperature mattutine si manterranno intorno ai trentadue o trentatré gradi Fahrenheit, circa zero gradi Celsius, con una temperatura percepita attorno ai ventotto gradi. Nel pomeriggio la massima toccherà i trentasette gradi Fahrenheit, ovvero tre gradi Celsius, tra le quattordici e le quindici, con vento debole da ovest e poi da nordovest tra le due e le sei miglia orarie. In serata il cielo resterà coperto, con temperature in lento calo verso i trentadue gradi Fahrenheit. Passiamo ora agli impegni di oggi. Stamattina la ricerca diretta sui tuoi calendari ha rilevato l'appuntamento sul calendario personale per il Final Exam Make Up, programmato dalle tredici alle quindici. Ti segnalo con trasparenza che in questa esecuzione non mi è stato possibile leggere l'elenco completo di tutti i calendari secondari e delle attività, quindi ti consiglio di dare una rapida occhiata al mattino a Cathedral Class Schedule e a Cathedral per confermare gli orari della mattina e gli eventuali check-in prima del recupero pomeridiano. Per lo spunto Do Less, Be More di oggi: con l'ultimo giorno della settimana degli esami finali, usa la sessione di recupero del pomeriggio per chiudere in modo definitivo le pendenze del semestre, così da iniziare il fine settimana e le vacanze di Natale con la mente davvero libera e leggera. Chiudiamo con la frase del giorno, di Orazio: Dimidium facti qui coepit habet — chi bene comincia è già a metà dell'opera. Buon venerdì e buon fine settimana, Brian!</p>
+]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 04:23:54 -0500</pubDate>
+      <guid isPermaLink="false">buongiorno-indianapolis-2026-12-18</guid>
+      <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-18.mp3" length="753696" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-18.vtt" type="text/vtt" language="it-IT" rel="captions" />
+      <itunes:duration>126</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://bgross19.github.io/buongiorno-indianapolis/cover.jpg" />
+    </item>
     <item>
       <title>Buongiorno, Indianapolis! — Giovedì 17 dicembre 2026</title>
       <description>Giovedì nuvoloso con possibile pioggia debole e fiocchi nel pomeriggio a Indianapolis, esame finale di Latino quarto e AP a Cathedral, check-in di leadership e festa natalizia dei docenti.</description>
