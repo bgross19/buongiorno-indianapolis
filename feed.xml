@@ -6,7 +6,7 @@
     <atom:link href="https://bgross19.github.io/buongiorno-indianapolis/feed.xml" rel="self" type="application/rss+xml" />
     <language>it-IT</language>
     <description>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 04:01:54 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:23:00 -0500</lastBuildDate>
     <itunes:author>Brian Gross</itunes:author>
     <itunes:summary>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,24 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Buongiorno, Indianapolis! — Martedì 22 dicembre 2026</title>
+      <description>Martedì insolitamente mite fino a sessantadue gradi Fahrenheit a Indianapolis con finestra di sole a mezzogiorno e pioggia leggera solo in serata, quattro attività Todoist tra casa e scuola.</description>
+      <itunes:summary>Martedì insolitamente mite fino a sessantadue gradi Fahrenheit a Indianapolis con finestra di sole a mezzogiorno e pioggia leggera solo in serata, quattro attività Todoist tra casa e scuola.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Martedì insolitamente mite fino a sessantadue gradi Fahrenheit a Indianapolis con finestra di sole a mezzogiorno e pioggia leggera solo in serata, quattro attività Todoist tra casa e scuola.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata di oggi di Buongiorno, Indianapolis! È martedì ventidue dicembre duemilaventisei. Partiamo subito dalle previsioni del tempo, perché oggi a Indianapolis ci aspetta una giornata quasi primaverile per essere a fine dicembre. Partiamo già molto miti, intorno ai quarantasei o quarantasette gradi Fahrenheit, circa otto gradi Celsius, con cielo nuvoloso e vento da sud sui nove o dieci miglia orarie. Tra le undici e le tredici si aprirà una bella finestra di sole parziale o pieno con temperature tra i cinquantatré e i cinquantanove gradi, e nel pomeriggio la massima toccherà addirittura i sessantadue gradi Fahrenheit, circa diciassette gradi Celsius, tra le quattordici e le quindici, con vento da sud sui tredici miglia orarie. Per quasi tutto il giorno resteremo asciutti: la pioggia leggera arriverà soltanto in serata tra le venti e le ventidue, con probabilità tra il trenta e il quaranta percento. Domani invece, mercoledì ventitré, sono attese piogge intense al settantacinque percento con vento forte da sud prima del brusco crollo termico della vigilia di Natale. Passiamo ora agli impegni di oggi. Dal riepilogo giornaliero di Todoist arrivato stanotte risultano quattro attività in scadenza e due in ritardo: preparare la casa per la serata alle diciassette, cambiare il filtro della caldaia, il lancio del plugin e della dashboard CHS Grade Alerts, e la correzione SJB. Complimenti per ieri, quando hai completato quattro delle cinque attività in programma. Ti segnalo con trasparenza che in questa esecuzione non mi è stato possibile leggere l'elenco completo dei tuoi singoli calendari Google né di Google Tasks, e la ricerca diretta non ha trovato eventi in agenda per oggi; dai comunque una rapida occhiata a Calendar per eventuali piani di famiglia o turni di Alicia. Per lo spunto Do Less, Be More di oggi: sfrutta la splendida finestra soleggiata e mite intorno a mezzogiorno per fare una corsa o stare all'aperto prima delle piogge di stasera e di domani, e scegli soltanto una o due priorità reali tra le attività di Todoist, lasciando spazio alla calma della pausa natalizia. Chiudiamo con la frase del giorno, di Marco Aurelio: Tutto ciò che ascoltiamo è un'opinione, non un fatto; tutto ciò che vediamo è una prospettiva, non la verità. Buon martedì e buona giornata, Brian!</p>
+]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 04:23:00 -0500</pubDate>
+      <guid isPermaLink="false">buongiorno-indianapolis-2026-12-22</guid>
+      <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-22.mp3" length="879264" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-22.vtt" type="text/vtt" language="it-IT" rel="captions" />
+      <itunes:duration>147</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://bgross19.github.io/buongiorno-indianapolis/cover.jpg" />
+    </item>
     <item>
       <title>Buongiorno, Indianapolis! — Lunedì 21 dicembre 2026</title>
       <description>Solstizio d'inverno mite e asciutto fino a cinquantadue gradi Fahrenheit a Indianapolis, riepilogo delle attività Todoist tra casa e scuola e preparazione prima delle piogge di martedì e mercoledì.</description>
