@@ -6,7 +6,7 @@
     <atom:link href="https://bgross19.github.io/buongiorno-indianapolis/feed.xml" rel="self" type="application/rss+xml" />
     <language>it-IT</language>
     <description>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 04:23:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:29:01 -0500</lastBuildDate>
     <itunes:author>Brian Gross</itunes:author>
     <itunes:summary>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,24 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Buongiorno, Indianapolis! — Mercoledì 23 dicembre 2026</title>
+      <description>Mercoledì molto piovoso a Indianapolis con pausa asciutta tra le nove e le tredici, pranzo con TSC al Blind Owl e brusco crollo termico notturno verso la Vigilia di Natale.</description>
+      <itunes:summary>Mercoledì molto piovoso a Indianapolis con pausa asciutta tra le nove e le tredici, pranzo con TSC al Blind Owl e brusco crollo termico notturno verso la Vigilia di Natale.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Mercoledì molto piovoso a Indianapolis con pausa asciutta tra le nove e le tredici, pranzo con TSC al Blind Owl e brusco crollo termico notturno verso la Vigilia di Natale.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata di oggi di Buongiorno, Indianapolis! È mercoledì ventitré dicembre duemilaventisei, antivigilia di Natale. Partiamo subito dalle previsioni del tempo per la nostra città, perché oggi la giornata sarà molto dinamica. Al momento sta già piovendo con temperatura intorno ai cinquantadue gradi Fahrenheit, circa undici gradi Celsius, e probabilità di precipitazioni al novantotto percento. La pioggia proseguirà intensa fino alle sette del mattino, poi tra le nove e le tredici ci aspetta una provvidenziale pausa nuvolosa ma asciutta, con temperature in salita fino a cinquantasei gradi Fahrenheit. Dal pomeriggio la pioggia tornerà con forza, tra le quattordici e le ventuno, con picchi tra il settanta e il settantacinque percento e massima di cinquantasette gradi, circa quattordici gradi Celsius. Attenzione poi alla serata e alla notte: dopo le venti il vento ruoterà da sudovest e ovest fino a sedici miglia orarie e il termometro crollerà dai cinquantatré gradi delle venti fino ai trentasei gradi delle ventitré, con percezione intorno ai ventisette gradi Fahrenheit. Domani, vigilia di Natale, la massima si fermerà a trentadue gradi con rischio di neve leggera al trentacinque percento e possibile ghiaccio sulle strade bagnate. Passiamo ora alla tua agenda di oggi. Sul calendario personale hai un solo appuntamento, posizionato alla perfezione nella pausa asciutta di metà giornata: dalle dodici e trenta alle tredici e trenta il pranzo con TSC al Blind Owl. Sul fronte delle attività, il riepilogo giornaliero di Todoist arrivato stanotte segnala zero compiti in scadenza oggi e quattro attività in ritardo. Ti ricordo con trasparenza che in questa esecuzione non mi è stato possibile leggere l'elenco completo dei tuoi singoli calendari secondari né di Google Tasks, quindi dai comunque una rapida occhiata a Calendar per confermare eventuali impegni di famiglia. Per lo spunto Do Less, Be More di oggi: visto il tempo instabile e l'avvicinarsi della Vigilia, goditi senza fretta il pranzo al Blind Owl, rientra prima del ritorno dei rovesci più forti nel pomeriggio e usa la serata piovosa e ventosa per rallentare completamente, rimandando o eliminando con serenità le vecchie attività in sospeso che non servono davvero in questa settimana di festa. Chiudiamo con la frase del giorno, di Seneca: Non è povero chi ha poco, ma chi desidera di più. Buon mercoledì e buona antivigilia di Natale, Brian!</p>
+]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 04:29:01 -0500</pubDate>
+      <guid isPermaLink="false">buongiorno-indianapolis-2026-12-23</guid>
+      <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-23.mp3" length="920304" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-23.vtt" type="text/vtt" language="it-IT" rel="captions" />
+      <itunes:duration>153</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://bgross19.github.io/buongiorno-indianapolis/cover.jpg" />
+    </item>
     <item>
       <title>Buongiorno, Indianapolis! — Martedì 22 dicembre 2026</title>
       <description>Martedì insolitamente mite fino a sessantadue gradi Fahrenheit a Indianapolis con finestra di sole a mezzogiorno e pioggia leggera solo in serata, quattro attività Todoist tra casa e scuola.</description>
