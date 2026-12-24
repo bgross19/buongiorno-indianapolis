@@ -6,7 +6,7 @@
     <atom:link href="https://bgross19.github.io/buongiorno-indianapolis/feed.xml" rel="self" type="application/rss+xml" />
     <language>it-IT</language>
     <description>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 04:29:01 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:01:01 -0500</lastBuildDate>
     <itunes:author>Brian Gross</itunes:author>
     <itunes:summary>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,24 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Buongiorno, Indianapolis! — Vigilia di Natale (Giovedì 24 dicembre 2026)</title>
+      <description>Vigilia di Natale fredda e ventosa a Indianapolis con rischio di ghiaccio e rapidi rovesci di neve, una sola attività Todoist e auguri per le feste.</description>
+      <itunes:summary>Vigilia di Natale fredda e ventosa a Indianapolis con rischio di ghiaccio e rapidi rovesci di neve, una sola attività Todoist e auguri per le feste.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Vigilia di Natale fredda e ventosa a Indianapolis con rischio di ghiaccio e rapidi rovesci di neve, una sola attività Todoist e auguri per le feste.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata speciale della vigilia di Natale di Buongiorno, Indianapolis! Oggi è giovedì ventiquattro dicembre duemilaventisei. Partiamo subito dalle previsioni del tempo per la nostra città, perché oggi è decisamente arrivato l'inverno. Al momento siamo intorno ai ventotto gradi Fahrenheit, circa meno due gradi Celsius, ma percepiti sui sedici gradi per il vento sostenuto da ovest a sedici miglia orarie. Per tutta la giornata il cielo resterà nuvoloso, con temperature stazionarie tra ventisette e ventinove gradi Fahrenheit e percezione ferma tra quattordici e sedici gradi sotto il vento da sudovest tra quindici e diciotto miglia orarie. È prevista una probabilità del venti percento di brevi rovesci di neve intorno alle nove, alle undici e alle tredici. Massima attenzione alla guida: l'umidità lasciata dalla pioggia di ieri potrebbe creare ghiaccio improvviso, soprattutto su ponti e cavalcavia. La buona notizia è che domani, giorno di Natale, tornerà il sole con una massima sui trentasette gradi Fahrenheit. Passiamo ora agli impegni di oggi. Dal riepilogo giornaliero di Todoist arrivato stanotte risulta una sola attività in scadenza, cioè la preparazione serale alle diciassette, oltre a tre attività in ritardo. Ti segnalo con trasparenza che in questa esecuzione non mi è stato possibile elencare i singoli calendari Google né Google Tasks, e la ricerca diretta non ha trovato eventi in calendario per oggi; controlla rapidamente Calendar per confermare gli orari della Messa della Vigilia e dei ritrovi di famiglia. Per lo spunto Do Less, Be More di questa vigilia di Natale: con il freddo pungente e il calendario praticamente vuoto, lascia scorrere le tre vecchie attività rimaste indietro e regala tutta la tua attenzione alle persone che ami, al calore di casa e alla gratitudine per questo anno. Chiudiamo con la frase del giorno, di Marco Aurelio: Molto poco è necessario per vivere una vita felice; è tutto dentro di te, nel tuo modo di pensare. Buona vigilia di Natale e buon Natale a te e ad Alicia, Brian!</p>
+]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 04:01:01 -0500</pubDate>
+      <guid isPermaLink="false">buongiorno-indianapolis-2026-12-24</guid>
+      <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-24.mp3" length="786816" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-24.vtt" type="text/vtt" language="it-IT" rel="captions" />
+      <itunes:duration>131</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://bgross19.github.io/buongiorno-indianapolis/cover.jpg" />
+    </item>
     <item>
       <title>Buongiorno, Indianapolis! — Mercoledì 23 dicembre 2026</title>
       <description>Mercoledì molto piovoso a Indianapolis con pausa asciutta tra le nove e le tredici, pranzo con TSC al Blind Owl e brusco crollo termico notturno verso la Vigilia di Natale.</description>
