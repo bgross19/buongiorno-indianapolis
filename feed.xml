@@ -6,7 +6,7 @@
     <atom:link href="https://bgross19.github.io/buongiorno-indianapolis/feed.xml" rel="self" type="application/rss+xml" />
     <language>it-IT</language>
     <description>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 04:18:11 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:00:58 -0500</lastBuildDate>
     <itunes:author>Brian Gross</itunes:author>
     <itunes:summary>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,24 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Buongiorno, Indianapolis! — Martedì 29 dicembre 2026</title>
+      <description>Martedì asciutto e fresco a Indianapolis con schiarite serali fino a trentanove gradi Fahrenheit, tutti gli otto calendari attivi liberi e nessun task in scadenza oggi.</description>
+      <itunes:summary>Martedì asciutto e fresco a Indianapolis con schiarite serali fino a trentanove gradi Fahrenheit, tutti gli otto calendari attivi liberi e nessun task in scadenza oggi.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Martedì asciutto e fresco a Indianapolis con schiarite serali fino a trentanove gradi Fahrenheit, tutti gli otto calendari attivi liberi e nessun task in scadenza oggi.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata di oggi di Buongiorno, Indianapolis! È martedì ventinove dicembre duemilaventisei. Partiamo subito dalle previsioni del tempo per la nostra città. Ci aspetta un martedì fresco e sostanzialmente asciutto, con una probabilità di precipitazioni ferma al dieci percento al mattino e in calo fino a zero nel tardo pomeriggio. Al momento siamo sui trentatré gradi Fahrenheit, circa un grado Celsius, con cielo nuvoloso e vento leggero da nord a quattro miglia orarie. Per tutta la mattina il cielo resterà coperto con temperature tra trentadue e trentaquattro gradi Fahrenheit, percepite intorno ai ventisette gradi; presta attenzione se esci presto in auto perché nelle cronache locali di stamattina è segnalato un avviso di nebbia gelata nella zona. Nel pomeriggio le nuvole si apriranno gradualmente: la massima toccherà i trentanove gradi Fahrenheit, circa quattro gradi Celsius, tra le quindici e le sedici, con schiarite parziali alle sedici e sole pieno alle diciassette. La serata sarà poi limpida e fredda, con temperature in discesa dai trentacinque gradi delle diciotto fino ai ventinove gradi Fahrenheit, circa meno due gradi Celsius, intorno alle ventidue e ventitré. Il vento resterà debole da nord e nordovest tra tre e sette miglia orarie. Domani, mercoledì trenta dicembre, tornerà il sole pieno per tutto il giorno con massima sui quarantatré gradi e zero percento di precipitazioni. Passiamo ora alla tua agenda di oggi. Ho controllato tutti gli otto calendari attivi e la tua lista di Google Tasks: questo martedì è completamente libero da appuntamenti e da scadenze. Nessuna lezione, nessuna riunione, nessun allenamento in calendario e nessun task in programma oggi. I prossimi promemoria su Google Tasks arriveranno soltanto a gennaio, durante il viaggio a Roma: il quattro gennaio spedire la cartolina di compleanno a tuo papà, il nove gennaio un breve controllo amministrativo e il dodici gennaio chiamare tuo papà per il suo compleanno. Per lo spunto Do Less, Be More di oggi: visto questo secondo giorno di fila completamente sgombro, prima del Team Meeting di domani mattina, scegli un'unica cosa che ti fa stare bene — una corsa tranquilla nel pomeriggio quando il cielo si apre, la tua scrittura quotidiana o qualche minuto di preparazione leggera per Roma — e lascia che tutto il resto aspetti con serenità. Chiudiamo con la frase del giorno, di Orazio: Dimidium facti qui coepit habet — chi ben comincia è già a metà dell'opera. Buon martedì e buona giornata, Brian!</p>
+]]></content:encoded>
+      <pubDate>Tue, 29 Dec 2026 04:00:58 -0500</pubDate>
+      <guid isPermaLink="false">buongiorno-indianapolis-2026-12-29</guid>
+      <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-29.mp3" length="962208" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-29.vtt" type="text/vtt" language="it-IT" rel="captions" />
+      <itunes:duration>160</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://bgross19.github.io/buongiorno-indianapolis/cover.jpg" />
+    </item>
     <item>
       <title>Buongiorno, Indianapolis! — Lunedì 28 dicembre 2026</title>
       <description>Lunedì asciutto con splendido sole mattutino a Indianapolis fino a quarantatré gradi Fahrenheit, tutti gli otto calendari attivi liberi e nessuna attività in scadenza oggi.</description>
