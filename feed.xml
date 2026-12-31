@@ -6,7 +6,7 @@
     <atom:link href="https://bgross19.github.io/buongiorno-indianapolis/feed.xml" rel="self" type="application/rss+xml" />
     <language>it-IT</language>
     <description>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 04:26:35 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:01:13 -0500</lastBuildDate>
     <itunes:author>Brian Gross</itunes:author>
     <itunes:summary>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,24 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Buongiorno, Indianapolis! — San Silvestro (Giovedì 31 dicembre 2026)</title>
+      <description>Ultimo giorno dell'anno asciutto fino a quarantuno gradi Fahrenheit a Indianapolis, massaggio decontratturante alle undici e serata al cinema a Carmel con Avengers Doomsday alle diciotto e quarantacinque.</description>
+      <itunes:summary>Ultimo giorno dell'anno asciutto fino a quarantuno gradi Fahrenheit a Indianapolis, massaggio decontratturante alle undici e serata al cinema a Carmel con Avengers Doomsday alle diciotto e quarantacinque.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Ultimo giorno dell'anno asciutto fino a quarantuno gradi Fahrenheit a Indianapolis, massaggio decontratturante alle undici e serata al cinema a Carmel con Avengers Doomsday alle diciotto e quarantacinque.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata di San Silvestro di Buongiorno, Indianapolis! Oggi è giovedì trentuno dicembre duemilaventisei, l'ultimo giorno dell'anno. Partiamo subito dalle previsioni del tempo per la nostra città. Ci aspetta un San Silvestro freddo all'alba ma tranquillo e sostanzialmente asciutto, perfetto per gli spostamenti di stasera. Al momento siamo intorno ai ventiquattro gradi Fahrenheit, circa meno quattro gradi Celsius, con cielo sereno e percezione sui diciotto gradi. In mattinata le nuvole aumenteranno gradualmente, con temperature in risalita dai ventitré gradi delle cinque fino a trentatré gradi a mezzogiorno e una probabilità minima di neve ferma al dieci percento. Nel pomeriggio si apriranno belle schiarite parziali tra le quattordici e le sedici, con massima di quarantuno gradi Fahrenheit, circa cinque gradi Celsius, e probabilità di precipitazioni in calo fino a zero. In serata, tra le diciotto e la mezzanotte, resteremo su un cielo nuvoloso che tenderà poi ad aprirsi verso il sereno dopo le ventuno, con temperature stabili intorno ai trentaquattro gradi Fahrenheit e vento debole da sud sui sei o sette miglia orarie. Domani, venerdì primo gennaio duemilaventisette, il nuovo anno inizierà più mite con massima di quarantanove gradi e cielo nuvoloso ma quasi asciutto. Passiamo ora alla tua agenda di oggi: che bellissimo modo di chiudere il duemilaventisei! Sul calendario personale, dalle undici a mezzogiorno, hai un massaggio decontratturante in East cinquantaseiesima strada. Poi il pomeriggio è completamente libero, e in serata, sul calendario Family, dalle diciotto e quarantacinque alle ventuno e sedici hai il film Avengers Doomsday al Flix Brewhouse di Carmel, sala uno, posti effe dodici ed effe tredici. Ricorda di portare la carta usata per l'acquisto o il codice QR, perché non sono ammessi ritardatari. Tutti gli altri sei calendari attivi sono completamente vuoti, e non hai nessuna attività in scadenza oggi su Google Tasks. Per lo spunto Do Less, Be More di quest'ultimo giorno dell'anno: oggi non c'è nulla da rincorrere. Goditi il massaggio per sciogliere le tensioni di un anno intenso, concediti un pomeriggio lento e poi stasera divertiti al cinema prima di brindare con serenità al duemilaventisette. Chiudiamo con la frase del giorno, di Seneca: Non è perché le cose sono difficili che non osiamo; è perché non osiamo che sono difficili. Buon San Silvestro e felice anno nuovo in anticipo, Brian!</p>
+]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 04:01:13 -0500</pubDate>
+      <guid isPermaLink="false">buongiorno-indianapolis-2026-12-31</guid>
+      <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2026-12-31.mp3" length="951696" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2026-12-31.vtt" type="text/vtt" language="it-IT" rel="captions" />
+      <itunes:duration>159</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://bgross19.github.io/buongiorno-indianapolis/cover.jpg" />
+    </item>
     <item>
       <title>Buongiorno, Indianapolis! — Mercoledì 30 dicembre 2026</title>
       <description>Mercoledì limpido e soleggiato con zero percento di precipitazioni e vento quasi assente a Indianapolis, massima di quarantatré gradi Fahrenheit e un solo impegno: Team Meeting alle nove.</description>
