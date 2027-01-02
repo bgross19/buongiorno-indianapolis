@@ -6,7 +6,7 @@
     <atom:link href="https://bgross19.github.io/buongiorno-indianapolis/feed.xml" rel="self" type="application/rss+xml" />
     <language>it-IT</language>
     <description>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 04:14:29 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:20:19 -0500</lastBuildDate>
     <itunes:author>Brian Gross</itunes:author>
     <itunes:summary>Il tuo briefing mattutino quotidiano in italiano da Indianapolis: meteo, agenda e uno spunto per iniziare la giornata.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,24 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Buongiorno, Indianapolis! — Sabato 2 gennaio 2027</title>
+      <description>Sabato di sole pieno e asciutto a Indianapolis fino a quarantatré gradi Fahrenheit; mattina tra la filiale BMV di Carmel alle nove ed Encounter Mary a Christ the King alle dieci e trenta, più il modulo Strava Truemed entro le diciassette e quattordici.</description>
+      <itunes:summary>Sabato di sole pieno e asciutto a Indianapolis fino a quarantatré gradi Fahrenheit; mattina tra la filiale BMV di Carmel alle nove ed Encounter Mary a Christ the King alle dieci e trenta, più il modulo Strava Truemed entro le diciassette e quattordici.</itunes:summary>
+      <content:encoded><![CDATA[
+<p>Sabato di sole pieno e asciutto a Indianapolis fino a quarantatré gradi Fahrenheit; mattina tra la filiale BMV di Carmel alle nove ed Encounter Mary a Christ the King alle dieci e trenta, più il modulo Strava Truemed entro le diciassette e quattordici.</p>
+<h3>Trascrizione</h3>
+<p>Buongiorno, Brian, e benvenuto alla puntata di oggi di Buongiorno, Indianapolis! È sabato due gennaio duemilaventisette. Partiamo subito dalle previsioni del tempo per la nostra città, perché oggi ci aspetta una bellissima giornata invernale di sole pieno e completamente asciutta, con zero percento di precipitazioni dalle sei del mattino fino a notte fonda. Al momento siamo sui trentasei gradi Fahrenheit, circa due gradi Celsius, con cielo nuvoloso e vento da nordest a sette miglia orarie, ma entro l'alba le nubi spariranno rapidamente e la minima scenderà intorno ai trenta gradi Fahrenheit tra le sette e le otto. Dalle nove alle diciassette splenderà il sole pieno, con giusto una breve velatura verso le undici, mentre la temperatura salirà a trentanove gradi a mezzogiorno e toccherà una massima limpida di quarantatré gradi Fahrenheit, circa sei gradi Celsius, alle quindici. In serata il cielo resterà sereno o poco nuvoloso con temperatura in graduale discesa fino a trentadue gradi alle ventitré e vento moderato da est intorno a sette o nove miglia orarie. Domani, domenica tre gennaio, torneranno un po' di nuvole con massima sui quarantaquattro gradi e dieci percento di pioggia. Passiamo ora alla tua agenda di oggi, che è piuttosto ricca al mattino ma si libera completamente nel pomeriggio. Sul calendario Family, dalle nove alle dieci hai l'appuntamento alla filiale BMV di Carmel, al duecentosettantuno di Merchants Square Drive. Porta con te la checklist completa: documento d'identità con foto non scaduto, lettera di estinzione del vincolo di State Farm per la Honda Civic del duemiladodici e numero di telaio del veicolo, per richiedere la modifica del titolo di proprietà e la copia cartacea. Ricorda che al sabato la filiale apre dalle nove a mezzogiorno e trenta. Subito dopo, dalle dieci e trenta alle tredici, sempre sul calendario Family, è in programma Encounter Mary duemilaventisette a Christ the King, nella Tuohy Hall, con preghiera alle dieci e trenta seguita dal brunch e dal panel alle undici e quindici — ricorda la nota che conferma l'orario del mattino nonostante la ricevuta riporti le quindici. Tutti gli altri calendari attivi sono liberi, anche se sul calendario Undebt punto it compare un avviso tecnico di sincronizzazione sull'account. Infine, su Google Tasks hai una sola scadenza importante oggi alle quattordici: compilare il breve modulo di valutazione Truemed per il rinnovo annuale di Strava su Google Play, pari a ottantacinque dollari e cinquantanove centesimi tasse incluse, prima che la finestra di ventiquattro ore si chiuda alle diciassette e quattordici. Per lo spunto Do Less, Be More di oggi: concentrando le commissioni del mattino tra le nove e l'una e sbrigando in cinque minuti il modulo di Strava appena rientri, ti regali un intero pomeriggio di sabato soleggiato e libero, perfetto per ricaricarti prima dell'anteprima della settimana di domani e dell'imminente viaggio a Roma. Chiudiamo con la frase del giorno, di Seneca: Non è vero che abbiamo poco tempo; la verità è che ne sprechiamo molto. Buon sabato, Brian!</p>
+]]></content:encoded>
+      <pubDate>Sat, 02 Jan 2027 04:20:19 -0500</pubDate>
+      <guid isPermaLink="false">buongiorno-indianapolis-2027-01-02</guid>
+      <enclosure url="https://bgross19.github.io/buongiorno-indianapolis/episodes/2027-01-02.mp3" length="1151712" type="audio/mpeg" />
+      <podcast:transcript url="https://bgross19.github.io/buongiorno-indianapolis/transcripts/2027-01-02.vtt" type="text/vtt" language="it-IT" rel="captions" />
+      <itunes:duration>192</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://bgross19.github.io/buongiorno-indianapolis/cover.jpg" />
+    </item>
     <item>
       <title>Buongiorno, Indianapolis! — Buon Anno! (Venerdì 1 gennaio 2027)</title>
       <description>Capodanno mite fino a quarantanove gradi Fahrenheit a Indianapolis con brevi schiarite pomeridiane, Messa alle nove a Christ the King e tutto il resto della giornata libero.</description>
